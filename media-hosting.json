@@ -1040,6 +1040,501 @@
       "path": "sam/resume/favicon.ico",
       "bytes": 15086,
       "sha256": "f1823f91962d7737fc113aef066ba07d909d564710cd278419d88f1f2969454c"
+    },
+    {
+      "path": "recipes/beef-sm.jpg",
+      "bytes": 5147,
+      "sha256": "097198cbeae5226d85ffb659b96e39f37e72b2a0d04c235eb710a74e8e86e366"
+    },
+    {
+      "path": "recipes/biscuits-preview.webp",
+      "bytes": 53324,
+      "sha256": "75c3efe037953f8d2ad40c52f44b60877e6ca9c339e12067a53a2e7e9e62adee"
+    },
+    {
+      "path": "recipes/biscuits-sm.jpg",
+      "bytes": 4804,
+      "sha256": "09453953381e11cdf1e6f8cb06b03df4f94852096315f6767ca87fa66acb4a13"
+    },
+    {
+      "path": "recipes/biscuits.jpg",
+      "bytes": 595072,
+      "sha256": "3c80f7bf6cde02abf0919edfab5c770dea6e3db3ea6c7370e8028ddd5bafd5ff"
+    },
+    {
+      "path": "recipes/brownies-preview.webp",
+      "bytes": 59196,
+      "sha256": "63f331cc3f9acaead4ee5933b44f79d0411d20b79f130c3632599c6dac641635"
+    },
+    {
+      "path": "recipes/brownies-sm.jpg",
+      "bytes": 4845,
+      "sha256": "87b95fb1249263367d17f85affded2f28527d274d8d769fa0ba2a0c14efe202e"
+    },
+    {
+      "path": "recipes/brownies.jpg",
+      "bytes": 596308,
+      "sha256": "2ceddad1276602802f56bfb28af3fe085ae04b251e8ac1b85945ab0e38390024"
+    },
+    {
+      "path": "recipes/cookies-preview.webp",
+      "bytes": 70122,
+      "sha256": "f3b709f097218fc44a69571bc584df8b22e06c8bf9043267b091eef86a2b5fe8"
+    },
+    {
+      "path": "recipes/cookies-sm.jpg",
+      "bytes": 5085,
+      "sha256": "6ed8daaeab89857dc7f254823b7ec5f7f52c6d41073a5964babc07d5ceb0eeaa"
+    },
+    {
+      "path": "recipes/cookies.jpg",
+      "bytes": 704538,
+      "sha256": "432efb54e45091fd1b8473ee7ee0deaa69286bac9b99d98136c321ae6e32e93e"
+    },
+    {
+      "path": "recipes/fish-preview.webp",
+      "bytes": 75182,
+      "sha256": "333780267fd62c06d4be659874cbb4269008269a9cc33241204d6d3802b646af"
+    },
+    {
+      "path": "recipes/fish-sm.jpg",
+      "bytes": 5246,
+      "sha256": "4bb13585b3e337a68c036bfbe7fa2e9a80951d7e76fe3f4e20c40ebc709d8c54"
+    },
+    {
+      "path": "recipes/fish.jpg",
+      "bytes": 716410,
+      "sha256": "1403498b30a77a726e668c3ba4298e5e0cab4bdf3268c6765d01581a1497b781"
+    },
+    {
+      "path": "recipes/orzo-broccoli-preview.webp",
+      "bytes": 112454,
+      "sha256": "3c953fa1f32f4ba1c7017b1f51e83e051b7dabd48513fc5d494eeda3385f9fb7"
+    },
+    {
+      "path": "recipes/orzo-broccoli-sm.jpg",
+      "bytes": 6119,
+      "sha256": "d844bfc79917589feface3feab195d8d1d49b40883188bfa45774468b4eb3674"
+    },
+    {
+      "path": "recipes/orzo-broccoli.jpg",
+      "bytes": 904756,
+      "sha256": "6731ad543d0002d01c81a24634e202456a9a77c48ca27f5be648c3268e0e69ff"
+    },
+    {
+      "path": "recipes/sprig.svg",
+      "bytes": 459,
+      "sha256": "daf14feb574cf8b72683871ff4f94e019608879d5018430ae9cf400e5f448481"
+    },
+    {
+      "path": "recipes/tenderloin-preview.webp",
+      "bytes": 97280,
+      "sha256": "1c1e33487ebc6e6c6d538d816900b99b5864ed03f11c4887da791f9490e86635"
+    },
+    {
+      "path": "recipes/tenderloin.jpg",
+      "bytes": 891617,
+      "sha256": "bb68fa5bb9f6b954dcba7994ad3de735cf3b6101951604da8b262bd1b7664696"
+    },
+    {
+      "path": "alyna/photos/alyna-41-small.webp",
+      "bytes": 19584,
+      "sha256": "1b23813a665c9ac60d4e8a45100ee605c4840c9221e5e6ea0d7a248d4a4527df"
+    },
+    {
+      "path": "alyna/photos/alyna-41.webp",
+      "bytes": 165046,
+      "sha256": "a5ebb8a1fc4607c2f9a89468f227d8395b1e84a8b71d0fad1a337759e7ee2db1"
+    },
+    {
+      "path": "alyna/photos/alyna-42-small.webp",
+      "bytes": 17726,
+      "sha256": "bdf1cf72be092def020c91752e7166e8ec5e99dc6c669b2bd78581df8aaa8804"
+    },
+    {
+      "path": "alyna/photos/alyna-42.webp",
+      "bytes": 117492,
+      "sha256": "961c30b696fd1c0d8fbdd34608c81fdb8bd073e46fd3c1f3bd7b06c59f5f32fb"
+    },
+    {
+      "path": "alyna/photos/alyna-43-small.webp",
+      "bytes": 23206,
+      "sha256": "3df7967472bf961bc142befbedcdb06bf2f5a24b3272b8ef30eba55c6c0b7c77"
+    },
+    {
+      "path": "alyna/photos/alyna-43.webp",
+      "bytes": 78096,
+      "sha256": "15721aebc2f9212df32174d40df91e0cf9716b6f37870b6fab11798adfdf3e6d"
+    },
+    {
+      "path": "alyna/photos/alyna-44-small.webp",
+      "bytes": 11190,
+      "sha256": "a864c88d3bbbc7e25a96343c18c5b064506590e8a145177e9d1c9536aba186b3"
+    },
+    {
+      "path": "alyna/photos/alyna-44.webp",
+      "bytes": 65684,
+      "sha256": "0ef15af8ee6bd901a54fe1369c035eee0685a0cbacccc71cd8b2ee5c6c063287"
+    },
+    {
+      "path": "alyna/photos/alyna-45-small.webp",
+      "bytes": 29722,
+      "sha256": "3fb35a2b1251aae5f30b8fb2a08b9144e41733a713c381de19ac47ef95f1f407"
+    },
+    {
+      "path": "alyna/photos/alyna-45.webp",
+      "bytes": 146652,
+      "sha256": "157db2beb9ee28c3fd1f0d10087087db51d962fe824f28071909f2a071b593df"
+    },
+    {
+      "path": "alyna/photos/alyna-46-small.webp",
+      "bytes": 54150,
+      "sha256": "dd26db2cf9a5807d66ea3cd1bf893a99c132473fe28bd3fb439c43ed00d869c3"
+    },
+    {
+      "path": "alyna/photos/alyna-46.webp",
+      "bytes": 221854,
+      "sha256": "5400a002b10bdc34cf17df7100e614fd16d9dd5a2381617adafd0a741bea3c40"
+    },
+    {
+      "path": "alyna/photos/alyna-47-small.webp",
+      "bytes": 37212,
+      "sha256": "c4b3ac3084ced386e4e5cf7cabb870ead3ecab8994e814cfa5c787aa07698e24"
+    },
+    {
+      "path": "alyna/photos/alyna-47.webp",
+      "bytes": 170248,
+      "sha256": "4d7f58571f6e75cf61a126c588e13e7a052bad3a7d4ee881a291f0fc7aca4af0"
+    },
+    {
+      "path": "alyna/photos/alyna-48-small.webp",
+      "bytes": 59622,
+      "sha256": "c1629f0ef94134234ff1c479d4587893a82bb3cee1a352c00324c969cf2f0b45"
+    },
+    {
+      "path": "alyna/photos/alyna-48.webp",
+      "bytes": 379448,
+      "sha256": "5253c01b8071ceccc4accadcee88a566ce86196d6356ebcbe5fa1b51532b700d"
+    },
+    {
+      "path": "alyna/photos/alyna-49-small.webp",
+      "bytes": 18754,
+      "sha256": "a27c3ce710d6918b3c35fbe6fade3c96351dd270a57904d66848807f429f7139"
+    },
+    {
+      "path": "alyna/photos/alyna-49.webp",
+      "bytes": 88780,
+      "sha256": "8c0f8cdb2ca2d3b00f09f21af69ee1a76973ef33ec9ed2de6073c6722b8ca9fd"
+    },
+    {
+      "path": "alyna/photos/alyna-50-small.webp",
+      "bytes": 17392,
+      "sha256": "9955d4f55dc367e96ce3f9f89926ad93acf40e6a153b9dc03b23b68e7094bcf1"
+    },
+    {
+      "path": "alyna/photos/alyna-50.webp",
+      "bytes": 69154,
+      "sha256": "128d511dac954d6a73b9acea8bff25cc90b19032485ca7e6d7cafc46d2331be6"
+    },
+    {
+      "path": "alyna/photos/alyna-51-small.webp",
+      "bytes": 37078,
+      "sha256": "867787f4004a3438c49fef65798ff981dbcf6434396e9e2214667ec53e879ddf"
+    },
+    {
+      "path": "alyna/photos/alyna-51.webp",
+      "bytes": 200192,
+      "sha256": "3948ec4b8eada50627649512f8f5f1cb2826becd85668eb7234eabefc9b28766"
+    },
+    {
+      "path": "alyna/photos/alyna-52-small.webp",
+      "bytes": 16840,
+      "sha256": "97d01f634e24157b76a938f33324f8d106299531fa4199f6ab0c0e042dd07ea8"
+    },
+    {
+      "path": "alyna/photos/alyna-52.webp",
+      "bytes": 78222,
+      "sha256": "b7a59a1014d57cff71b7294e2fbc254b6f1c97f46cecc5d1b54b84306fe0d81f"
+    },
+    {
+      "path": "alyna/photos/alyna-53-small.webp",
+      "bytes": 50902,
+      "sha256": "fde9df0490e25fc35a03ca97e441906b11dcb12ac6e34cbbe1e6243964694d00"
+    },
+    {
+      "path": "alyna/photos/alyna-53.webp",
+      "bytes": 271816,
+      "sha256": "a2c23172564c8af2db37b53b3121bfc990854711dd016ac3ddfeeb0430fb5112"
+    },
+    {
+      "path": "alyna/photos/alyna-54-small.webp",
+      "bytes": 21690,
+      "sha256": "7a3c17943eaf2bb2cdd4770df1c480a708c8347d91a5e87f1843a9feb9d7bf78"
+    },
+    {
+      "path": "alyna/photos/alyna-54.webp",
+      "bytes": 112578,
+      "sha256": "4aa0b60358fcc52dec539b00815bbbcae28d3d7ab117f7a77a773b2fc39957bc"
+    },
+    {
+      "path": "alyna/photos/alyna-55-small.webp",
+      "bytes": 31356,
+      "sha256": "8663b27043476991fc3d6edfc8eb825f6c7a61f8df33ef11e5ef32336104e494"
+    },
+    {
+      "path": "alyna/photos/alyna-55.webp",
+      "bytes": 178922,
+      "sha256": "f5aa042f1b109813d6a2e3c3d1aada796df4f708bcae90ceb83659fa60ad0e94"
+    },
+    {
+      "path": "alyna/photos/alyna-56-small.webp",
+      "bytes": 10496,
+      "sha256": "87a5c6f36c3c426037eead4f209435f0dcfbb9ee41af4b6e8e61dcf25dbf4aa8"
+    },
+    {
+      "path": "alyna/photos/alyna-56.webp",
+      "bytes": 48504,
+      "sha256": "7d48f72653ae876e5f96c2db51e3819f3354117437ce7eb504eb9e4a4c1898ec"
+    },
+    {
+      "path": "alyna/photos/alyna-57-small.webp",
+      "bytes": 19032,
+      "sha256": "162e168dab9f404fc72957ae4de70e2250b8a089f2321dcabc58037e2dc749ff"
+    },
+    {
+      "path": "alyna/photos/alyna-57.webp",
+      "bytes": 118724,
+      "sha256": "8fa60f89e68ed6a71bd8c70d09d81a4157c13ed1ea7270d73af1b962fbd741c5"
+    },
+    {
+      "path": "alyna/photos/alyna-58-small.webp",
+      "bytes": 10294,
+      "sha256": "a989d17b94fa1d084b5b7675be5c4ae15fcf23c9e90cbe9077ce0dbb0e16159d"
+    },
+    {
+      "path": "alyna/photos/alyna-58.webp",
+      "bytes": 46290,
+      "sha256": "e3aba71bc25ab2b469ba699ff31aa229bc1a797e919fa758ba95d7ac27aa01af"
+    },
+    {
+      "path": "alyna/photos/alyna-59-small.webp",
+      "bytes": 26652,
+      "sha256": "05a333b03ad6655d439c498b69329c99e361792a98baae991f0b046c009809c1"
+    },
+    {
+      "path": "alyna/photos/alyna-59.webp",
+      "bytes": 169040,
+      "sha256": "1e22d66b988f1727b8cf690bbf7cceca854576601db5ee8c92e604602f100924"
+    },
+    {
+      "path": "alyna/photos/alyna-60-small.webp",
+      "bytes": 20560,
+      "sha256": "1be21adad9a9c90c52a73fa66bf66d6ec58eb243d39cd0d029527ed90040c35e"
+    },
+    {
+      "path": "alyna/photos/alyna-60.webp",
+      "bytes": 134972,
+      "sha256": "aac5499c6626a303ce6f74124e80cd393b51bdb71916776aeba5f7dc9b322509"
+    },
+    {
+      "path": "alyna/photos/alyna-61-small.webp",
+      "bytes": 17606,
+      "sha256": "4611dc4903b979177dd4d7e782eafda714fce66cd7b590b458d6b4e390c72a20"
+    },
+    {
+      "path": "alyna/photos/alyna-61.webp",
+      "bytes": 152270,
+      "sha256": "63a69a2ad6f0af0d62fbb31d7d11b0ac1ef05a1ae98bc3ab217869002407bd26"
+    },
+    {
+      "path": "alyna/photos/alyna-62-small.webp",
+      "bytes": 28124,
+      "sha256": "87cee09813c0833265e19944df664287a0fe30d243472f657f74fcb4943b4ce4"
+    },
+    {
+      "path": "alyna/photos/alyna-62.webp",
+      "bytes": 109798,
+      "sha256": "a44eb967e8a5a18e59da9c8bc855767fb1a46f6a9244a482250f64d10a6703a5"
+    },
+    {
+      "path": "alyna/photos/alyna-63-small.webp",
+      "bytes": 33224,
+      "sha256": "0f3a744a792fd65b0da790a3855d579d0ee7663e3622b2abf76c4f50d5d7a50a"
+    },
+    {
+      "path": "alyna/photos/alyna-63.webp",
+      "bytes": 139228,
+      "sha256": "a0ba8cfc1bf7da69a5ac21afc83483b18b2632732f77fec33483c649c2e6bd73"
+    },
+    {
+      "path": "alyna/photos/alyna-64-small.webp",
+      "bytes": 24156,
+      "sha256": "6d9c40526f76c19e2ed4fcf0cbeb0cd50b113bb02274e9cb57d6b4ebf0b10ee7"
+    },
+    {
+      "path": "alyna/photos/alyna-64.webp",
+      "bytes": 97094,
+      "sha256": "e5ad5f616d01e09d0281ae62dde8ad0bee7de0057d85ed0e7460bd555936eb63"
+    },
+    {
+      "path": "alyna/photos/alyna-65-small.webp",
+      "bytes": 32746,
+      "sha256": "e4597abb792aadb678c92560a65d393accf02b12cff325c49ad929624bc8f62e"
+    },
+    {
+      "path": "alyna/photos/alyna-65.webp",
+      "bytes": 247604,
+      "sha256": "3bad72a68f986d88e0545f46be89fcb740523b5640d5a11deb004d5839244b25"
+    },
+    {
+      "path": "alyna/photos/alyna-66-small.webp",
+      "bytes": 23554,
+      "sha256": "9668eecf1f116010e6fad00ca272c2464ea6fda034945dc9e106147ee780d220"
+    },
+    {
+      "path": "alyna/photos/alyna-66.webp",
+      "bytes": 90868,
+      "sha256": "87d8debc92e17bb62cfd2617a1d9ba2e5fc487a28eeb1c74bc6c6fb9b865df91"
+    },
+    {
+      "path": "alyna/photos/alyna-67-small.webp",
+      "bytes": 23272,
+      "sha256": "53f9bbc7ef70051e8d0d6a7fc5a7d13bd47beb2708843e883ca78531ffbcd97b"
+    },
+    {
+      "path": "alyna/photos/alyna-67.webp",
+      "bytes": 145332,
+      "sha256": "aa97339b8e91281c95e33a1fba28b7adbdc5c0b00448ffb42cc3ab344910c416"
+    },
+    {
+      "path": "alyna/photos/alyna-68-small.webp",
+      "bytes": 41062,
+      "sha256": "e8c9b89e32dfa9bb96b36d18812217a0b311aa4cfc36054d46de83df1e034aff"
+    },
+    {
+      "path": "alyna/photos/alyna-68.webp",
+      "bytes": 72224,
+      "sha256": "48b92d5e82e4c45b9b94f53438facad06874736a55097dc2c07e3194175727b2"
+    },
+    {
+      "path": "alyna/photos/alyna-69-small.webp",
+      "bytes": 51518,
+      "sha256": "beba6fbb27017b2509a5119eb2a08a1147bf04cc10b0d2e1890f4e53f82c4344"
+    },
+    {
+      "path": "alyna/photos/alyna-69.webp",
+      "bytes": 282488,
+      "sha256": "d1693b30e175b66d4ac539067224eed39a52a21dc2f49053e204dd2700cd814a"
+    },
+    {
+      "path": "alyna/photos/alyna-70-small.webp",
+      "bytes": 65964,
+      "sha256": "64b745dc4b46359d417e5dd4da0f8c99dc01b2379607ac729e317c5786010853"
+    },
+    {
+      "path": "alyna/photos/alyna-70.webp",
+      "bytes": 420824,
+      "sha256": "e1f8d1f64b1680a0d582d59017fbf58a5e1e055953de8683a011ecde73696579"
+    },
+    {
+      "path": "alyna/photos/alyna-71-small.webp",
+      "bytes": 38716,
+      "sha256": "5939278c8cdfecf932e978c02a060b3cce7cccc7acb7f609bf48a5f7f81661f5"
+    },
+    {
+      "path": "alyna/photos/alyna-71.webp",
+      "bytes": 213016,
+      "sha256": "60bd873e771796ef63fd09b1037b10670e00bbc8be798648c14c205b056307e0"
+    },
+    {
+      "path": "alyna/photos/alyna-72-small.webp",
+      "bytes": 37762,
+      "sha256": "d8583dce8ad4d217bc7e29b4a4a86e3b215dc739d9d4161bb7dac73a751581f4"
+    },
+    {
+      "path": "alyna/photos/alyna-72.webp",
+      "bytes": 195930,
+      "sha256": "ed93f39f0b21f24e583405fa8808f77ef80ad444c67240ec83f0a78ff32e1d15"
+    },
+    {
+      "path": "alyna/photos/alyna-73-small.webp",
+      "bytes": 34520,
+      "sha256": "cc25d416e4d2fe9ab16490534f2c16eed5f7ef71a5bd085470e5928c21a2ea25"
+    },
+    {
+      "path": "alyna/photos/alyna-73.webp",
+      "bytes": 188772,
+      "sha256": "8b3e015476e246bd2c833a15a22223ba37af31785f6477c39eb164d477634e03"
+    },
+    {
+      "path": "alyna/photos/alyna-74-small.webp",
+      "bytes": 50134,
+      "sha256": "494b525eddd2bfbf8df1c82b250b0a0bdd4dae0c1959fb7f4c3149f8f4657c13"
+    },
+    {
+      "path": "alyna/photos/alyna-74.webp",
+      "bytes": 203104,
+      "sha256": "580a6f2ad276f93d30bd5a4282be8e86ca5819362a5aa68596fc340b17869000"
+    },
+    {
+      "path": "alyna/photos/alyna-75-small.webp",
+      "bytes": 16012,
+      "sha256": "357e3711d9cb012396b78ea8925e00736ec97779d8ea9e2e9398015efc05ef03"
+    },
+    {
+      "path": "alyna/photos/alyna-75.webp",
+      "bytes": 86472,
+      "sha256": "1d23877799760595132965051ef0768834ee41259296f6c90f06ceae104bae7c"
+    },
+    {
+      "path": "alyna/photos/alyna-76-small.webp",
+      "bytes": 33136,
+      "sha256": "5c5eae2ea1e7ae2306b652fb2a3d0a6e412dc7fac12e6aacfc8321567d93b3fa"
+    },
+    {
+      "path": "alyna/photos/alyna-76.webp",
+      "bytes": 131218,
+      "sha256": "7cb9c4a2ee04551cdae08d8427dc16c105aa94f0d78da5860a205acf63ac642a"
+    },
+    {
+      "path": "alyna/photos/alyna-77-small.webp",
+      "bytes": 41156,
+      "sha256": "681bc7f2848ab671307debb1ba1c0f310a4a6c70fcc1b4df46f71e14f025f93c"
+    },
+    {
+      "path": "alyna/photos/alyna-77.webp",
+      "bytes": 177708,
+      "sha256": "661f011fb73df2b5932524ff3efd0d8b945456c5ac69e5790c8b48e2ecae0e23"
+    },
+    {
+      "path": "alyna/photos/alyna-78-small.webp",
+      "bytes": 50248,
+      "sha256": "1436c5332f739d87b1cec4776dd4376fa628e61a5c4631e29f0fbde1bec58e38"
+    },
+    {
+      "path": "alyna/photos/alyna-78.webp",
+      "bytes": 228000,
+      "sha256": "2cc6f20207c5a76c6e4d79c3a774c097688eb0e44e89854ecca52ce606247436"
+    },
+    {
+      "path": "alyna/photos/alyna-79-small.webp",
+      "bytes": 33248,
+      "sha256": "e2cc187225bbda5b646570a9ffa387c576fe2befbb2268d61c103a0d1e6b574a"
+    },
+    {
+      "path": "alyna/photos/alyna-79.webp",
+      "bytes": 280456,
+      "sha256": "48bd8f0682e5f9b5062ebe8c3bfafadfa831b321f4310f9a7b6014b8f3bdedf3"
+    },
+    {
+      "path": "alyna/photos/alyna-80-small.webp",
+      "bytes": 34078,
+      "sha256": "83144041d850ab1177455ddff8f3aecdfea5b86f38ee6400bcb5b925457931df"
+    },
+    {
+      "path": "alyna/photos/alyna-80.webp",
+      "bytes": 151496,
+      "sha256": "64749018bbcecbecf523d3bee6766f77ae850ca5f02d855c8f911556beecaea2"
     }
   ]
 }

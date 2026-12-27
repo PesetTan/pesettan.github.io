@@ -19,13 +19,27 @@ const familyPages = [
   'memorial/index.html',
   'memorial/kimkoeut/index.html',
   'sam/resume/index.html',
+  'recipes/index.html',
+  'recipes/tenderloin/index.html',
+  'recipes/chicken/index.html',
+  'recipes/fish/index.html',
+  'recipes/biscuits/index.html',
+  'recipes/brownies/index.html',
+  'recipes/cookies/index.html',
 ];
 
 for (const page of familyPages) {
   const output = path.join('docs', page);
-  const html = await readFile(output, 'utf8');
+  // A standalone copy can run against an already built résumé.
+  const html = (await readFile(output, 'utf8'))
+    .replace(/<header class="family-header">[\s\S]*?<\/header>/g, placeholder);
   if (html.split(placeholder).length !== 2) {
-    throw new Error(`Expected one family header placeholder in ${output}`);
+    throw new Error(`Expected one family header in ${output}`);
   }
-  await writeFile(output, html.replace(placeholder, header));
+  const route = '/' + page.replace(/index\.html$/, '');
+  const nav = header.replace(/<a href="([^"]+)">/g, (link, href) => {
+    if (!route.startsWith(href)) return link;
+    return `<a href="${href}" aria-current="${route === href ? 'page' : 'location'}">`;
+  });
+  await writeFile(output, html.replace(placeholder, nav));
 }

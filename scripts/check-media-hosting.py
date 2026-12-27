@@ -24,7 +24,8 @@ for folder in ['family', 'docs']:
             continue
         text = p.read_text()
         for match in pattern.finditer(text):
-            if text[max(0, match.start() - 10):match.start()].endswith('download='):
+            # HTML attributes and compiled JSX both supply a suggested filename.
+            if text[max(0, match.start() - 10):match.start()].endswith(('download=', 'download:')):
                 continue
             url = match[1]
             parsed = urlsplit(url)
