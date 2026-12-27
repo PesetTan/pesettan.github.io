@@ -16,7 +16,7 @@ const groups = [
 ];
 const steps = [
   {name:'Heat the oven',time:'Preheat',icon:'therm',
-   text:'Place the rack <strong>one level above center</strong>, in the upper third. Leave space below the top heating element. Preheat to <strong>{425°F|220°C}</strong>. Line a metal sheet pan with parchment rated for that temperature. Keep the butter and buttermilk cold until you need them.',
+   text:'Set the rack at <strong>level 4 of 5</strong>, counting from the bottom. Leave space below the top heating element. Preheat to <strong>{425°F|220°C}</strong>. Line a metal sheet pan with parchment rated for that temperature. Keep the butter and buttermilk cold until you need them.',
    items:[],tools:['Sheet pan','Baking parchment']},
   {name:'Leave flecks of butter',time:'4 min',
    text:'Whisk the flour, baking powder, baking soda and salt in a large bowl. Toss in the butter. Cut it in with a pastry blender or pinch it quickly between your fingertips. Stop when you see a mix of crumbs and <strong>pea-size pieces</strong>.',
@@ -31,7 +31,7 @@ const steps = [
    text:'Pat to about <strong>{¾ inch|2 cm} thick</strong>, roughly {6 × 8 inches|15 × 20 cm}. Cut straight down with a sharp knife to make two rows of three. Transfer to the pan about {1 inch|2.5 cm} apart for crisp edges. Brush just the tops with a little extra buttermilk.',
    items:[],tools:['Sharp knife','Prepared pan','Pastry brush and a splash of buttermilk']},
   {name:'Bake until golden',time:'15–20 min',
-   text:'Center the tray on the <strong>upper-middle rack</strong>. Bake at <strong>{425°F|220°C}</strong>. Move on to the gravy while the biscuits bake. Check them at 15 minutes. Look for golden tops and browned bottoms. Split one at a seam to check that the center looks fluffy with no wet streaks. Give it another 2 minutes if needed.',
+   text:'Center the tray on <strong>level 4</strong>, one above the middle. Bake at <strong>{425°F|220°C}</strong>. Move on to the gravy while the biscuits bake. Check them at 15 minutes. Look for golden tops and browned bottoms. Split one at a seam to check that the center looks fluffy with no wet streaks. Give it another 2 minutes if needed.',
    items:[],tools:['Oven mitts','Cooling rack']},
   {name:'Reheat the gravy',time:'While baking',
    text:'During the last few minutes of baking, warm the gravy in a small saucepan over medium heat, stirring often. If it has thickened, whisk in a splash of water. Bring it to a <strong>full boil</strong> and check it reaches at least <strong>{165°F|74°C}</strong> throughout.',

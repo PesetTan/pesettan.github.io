@@ -28,10 +28,10 @@ const groups = [
 ];
 const steps = [
   {name:'Set up the baking dish',time:'5 min',
-   text:'Before preheating, set the <strong>middle rack</strong> about {10 inches|25 cm} below the top broiler. Heat the oven to <strong>{425°F|220°C}</strong>. Use a deep, <strong>broiler-safe metal</strong> {9 × 13-inch|23 × 33 cm} pan. Drain the tomatoes, saving {1 tbsp|15 ml} oil for the crust. Hold back <strong>{1 cup|240 ml} of stock</strong> for adjustments.',
+   text:'Set the rack at <strong>level 3 of 5</strong> from the bottom. For the final broil, check for about {10 inches|25 cm} of clearance below the top element while the oven is cold. Heat the oven to <strong>{425°F|220°C}</strong>. Use a deep, <strong>broiler-safe metal</strong> {9 × 13-inch|23 × 33 cm} pan. Drain the tomatoes, saving {1 tbsp|15 ml} oil for the crust. Hold back <strong>{1 cup|240 ml} of stock</strong> for adjustments.',
    items:['dried','stock'],tools:['Deep broiler-safe baking pan','Foil','Measuring cup and a small bowl']},
   {name:'Start the covered bake',time:'25–30 min',
-   text:'Whisk the tomato paste into <strong>{3 cups|710 ml} of stock</strong> in the pan. Stir in garlic, Italian seasoning, pepper, optional chile flakes and sun-dried tomatoes. Spread the dry orzo evenly under the liquid. Seal tightly with foil. Center on the middle rack and <strong>bake for 25 minutes</strong>. Prepare the bacon and broccoli while it bakes.',
+   text:'Whisk the tomato paste into <strong>{3 cups|710 ml} of stock</strong> in the pan. Stir in garlic, Italian seasoning, pepper, optional chile flakes and sun-dried tomatoes. Spread the dry orzo evenly under the liquid. Seal tightly with foil. Center the pan on level 3 and <strong>bake for 25 minutes</strong>. Prepare the bacon and broccoli while it bakes.',
    items:['paste','garlic','italian','pepper','chile','orzo'],tools:['Drained sun-dried tomatoes','{3 cups|710 ml} stock','Whisk']},
   {name:'Crisp the bacon and steam the broccoli',time:'While baking',
    text:'Cook the bacon in a skillet over medium heat, turning until crisp. Drain on paper towels and crumble. <strong>Save half for serving.</strong> Steam the broccoli over boiling water for <strong>2 minutes</strong>, just until bright green and still firm. Drain well and pat dry. Prep the chicken, tomatoes and spinach. Warm the reserved stock.',
@@ -43,6 +43,6 @@ const steps = [
    text:'While the chicken heats, mix the panko with the reserved tomato oil and remaining Parmesan. Take the pan out and switch on the broiler. Stir once. If the orzo is stiff, loosen with a splash of hot stock. It should look a little saucy. Scatter the crumbs evenly on top.',
    items:['panko'],tools:['{1 tbsp|15 ml} reserved oil','Remaining {¼ cup|29 g} Parmesan']},
   {name:'Broil, rest and add the bacon',time:'1–3 min + rest',
-   text:'Return the pan to the <strong>same middle rack</strong>. Broil for about 1–3 minutes. Watch continuously, checking every 30 seconds, and remove as soon as the crumbs turn golden. <strong>Rest 10 minutes</strong> to let the sauce thicken. Scatter the <strong>remaining crisp bacon</strong>, basil and optional lemon zest over the crust just before serving. Taste before salting.',
+   text:'Return the pan to <strong>level 3</strong>. Broil for about 1–3 minutes. Watch continuously, checking every 30 seconds, and remove as soon as the crumbs turn golden. <strong>Rest 10 minutes</strong> to let the sauce thicken. Scatter the <strong>remaining crisp bacon</strong>, basil and optional lemon zest over the crust just before serving. Taste before salting.',
    items:['basil','zest','salt'],tools:['Reserved half of the bacon','Oven mitts and heatproof trivet']}
 ];

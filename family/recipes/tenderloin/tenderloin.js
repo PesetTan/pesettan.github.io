@@ -32,7 +32,7 @@ const steps = [
   },
   {
     name:'Make the garlic herb butter',time:'5 min',
-    text:'On cooking day, preheat the oven to <strong>{425°F|220°C}</strong> with a rack in the middle. In a small bowl, stir together the softened butter, minced garlic, chopped rosemary, thyme leaves and optional Dijon. Set aside for after the sear.',
+    text:'On cooking day, set the oven rack at <strong>level 3 of 5</strong>, counting from the bottom. Preheat to <strong>{425°F|220°C}</strong>. In a small bowl, stir together the softened butter, minced garlic, chopped rosemary, thyme leaves and optional Dijon. Set aside for after the sear.',
     items:['butter','garlic','rosemary','thyme','dijon']
   },
   {

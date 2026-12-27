@@ -18,7 +18,7 @@ const groups = [
 ];
 const steps = [
   {name:'Line the pan',time:'5 min',
-   text:'Use the <strong>middle rack</strong>. Preheat the oven to <strong>{325°F|165°C}</strong>. Lightly grease <strong>{an 8-inch|a 20 cm} square light-colored metal pan</strong>. Line it with parchment, leaving two ends long enough to use as handles.',
+   text:'Set the rack at <strong>level 3 of 5</strong>, counting from the bottom. Preheat the oven to <strong>{325°F|165°C}</strong>. Lightly grease <strong>{an 8-inch|a 20 cm} square light-colored metal pan</strong>. Line it with parchment, leaving two ends long enough to use as handles.',
    items:[],tools:['{8-inch|20 cm} square metal pan','Parchment paper','A little butter for the pan']},
   {name:'Toast the walnuts',time:'3–5 min',
    text:'If using nuts, stir them in a dry skillet over medium-low heat until fragrant and just golden. Tip them onto a plate immediately. Let them cool while you mix the batter.',
@@ -33,7 +33,7 @@ const steps = [
    text:'Sprinkle the flour over the bowl. Use a flexible spatula to sweep along the bottom and fold the batter over itself. Add the cooled nuts with the last few strokes. Stop as soon as the white streaks disappear. Spread evenly into the corners of the pan.',
    items:['flour'],tools:['Spatula','Cooled walnuts, if using','Prepared pan']},
   {name:'Check the center early',time:'30–40 min',
-   text:'Center the pan on the <strong>middle rack</strong> and bake at <strong>{325°F|165°C}</strong>. Start checking at 30 minutes. The edges should be set and a toothpick in the center should pick up <strong>moist crumbs</strong>. If you see wet batter, check again in 2–3 minutes. A completely dry pick usually means a firmer brownie.',
+   text:'Center the pan on <strong>level 3</strong> and bake at <strong>{325°F|165°C}</strong>. Start checking at 30 minutes. The edges should be set and a toothpick in the center should pick up <strong>moist crumbs</strong>. If you see wet batter, check again in 2–3 minutes. A completely dry pick usually means a firmer brownie.',
    items:[],tools:['Toothpick','Oven mitts']},
   {name:'Cool before cutting',time:'About 2 hours',
    text:'Put the pan on a rack and cool completely, about <strong>2 hours</strong>. Lift out the slab using the parchment. Slice into a four-by-four grid for 16 squares, wiping the blade clean between cuts.',
