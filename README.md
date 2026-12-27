@@ -3,7 +3,7 @@
 GitHub Pages serves `docs/` from `main` at https://www.thetanfamily.net/.
 
 - `/`: Windswept family landing page with the link directory at `/#links`. Edit `family/index.html` and `family/style.css`.
-- `/recipes/` hosts Sunday Table. Edit the collection and six standalone recipes in `family/recipes/`. Keep the recipe links and the page list in `scripts/copy-family.mjs` in sync. The public collection is maintained independently from the original private site.
+- `/recipes/` hosts Sunday Table. Edit the collection and eight standalone recipes in `family/recipes/`. Keep the recipe links and the page list in `scripts/copy-family.mjs` in sync. The public collection is maintained independently from the original private site.
 - `/daisys-farm/` and `/design/` come from their own GitHub Pages projects.
 - `/alyna/`: Alyna’s photo and video album, ordered by original capture time, with shared seasonal colors, category filters, and a keyboard-accessible viewer. Edit `family/alyna/`. Video uses native controls and plays on request.
 - `/alyna/birthday-2027/`: Alyna + Ellene's February 2027 invitation, household RSVPs, and approved satellite parking guide. Edit `birthday-2027/` and follow its README to rebuild. The existing Sites backend stores responses and provides the protected host dashboard.

@@ -23,6 +23,8 @@ const familyPages = [
   'recipes/tenderloin/index.html',
   'recipes/chicken/index.html',
   'recipes/fish/index.html',
+  'recipes/turkey/index.html',
+  'recipes/salmon/index.html',
   'recipes/biscuits/index.html',
   'recipes/brownies/index.html',
   'recipes/cookies/index.html',

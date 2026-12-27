@@ -1535,6 +1535,36 @@
       "path": "alyna/photos/alyna-80.webp",
       "bytes": 151496,
       "sha256": "64749018bbcecbecf523d3bee6766f77ae850ca5f02d855c8f911556beecaea2"
+    },
+    {
+      "path": "recipes/salmon-preview.webp",
+      "bytes": 61690,
+      "sha256": "62ad115da8c7a21558c39e4dd1581f9b5e794a0d0dd9d0285ec8912fb54806dc"
+    },
+    {
+      "path": "recipes/salmon-sm.jpg",
+      "bytes": 9900,
+      "sha256": "e014fd4ff5ac60973c0f86bfe9d7016aade931084b642dbed1c20332fca4ef96"
+    },
+    {
+      "path": "recipes/salmon.jpg",
+      "bytes": 646115,
+      "sha256": "378ef5d79e07e2df731851d302d11cb503dd2a0bf2a34b362a488f7c3fbc69e0"
+    },
+    {
+      "path": "recipes/turkey-preview.webp",
+      "bytes": 58124,
+      "sha256": "97eff04345a5f591015fa616ac9378d1076a2b7eb749f45b295faea3e05d304b"
+    },
+    {
+      "path": "recipes/turkey-sm.jpg",
+      "bytes": 9556,
+      "sha256": "50c2d336b8467a69c1a04f24a2a9ae09cfe25b480e12ee778bb3a48416f2ee1a"
+    },
+    {
+      "path": "recipes/turkey.jpg",
+      "bytes": 630114,
+      "sha256": "9b951c10a37b87a40f640a648a9e9dd0ca747b462f4a283f82ff57a33b95435d"
     }
   ]
 }

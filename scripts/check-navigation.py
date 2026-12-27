@@ -8,7 +8,7 @@ projects = {'/design/', '/daisys-farm/'}  # Separate GitHub Pages sites
 destinations = {'/recipes/', '/alyna/', '/daisy/', '/alyna/birthday-2027/',
                 '/sam/resume/', '/memorial/', '/memorial/kimkoeut/'} | projects
 recipes = {f'/recipes/{p.parent.name}/' for p in (docs / 'recipes').glob('*/index.html')}
-assert len(recipes) == 6
+assert len(recipes) == 8
 routes = (destinations - projects - {'/alyna/birthday-2027/'}) | recipes | {'/'}
 
 
@@ -53,6 +53,8 @@ for route, page in pages.items():
         assert recipes <= page.links, f'Missing recipe link in {route}'
         if route in recipes:
             assert {'ingredients', 'instructions'} <= page.ids, route
+            if route in {'/recipes/turkey/', '/recipes/salmon/'}:
+                assert 'toddler' in page.ids and '#toddler' in page.links, route
     for url in page.links:
         target = urlsplit(urljoin(route, url))
         if target.netloc or target.scheme or target.path in projects:
