@@ -5,7 +5,7 @@ const groups = [
     ['oil','2 tbsp','30 ml','olive oil'],
     ['mGarlic','3 cloves','3 cloves','garlic, minced for the marinade'],
     ['mItalian','1½ tsp','7.5 ml','Italian seasoning'],
-    ['paprika','1 tsp','5 ml','sweet paprika'],
+    ['paprika','1 tsp','5 ml','regular paprika','Use the mild variety labeled “Paprika” on the jar.'],
     ['dijon','1 tsp','5 ml','Dijon mustard'],
     ['mPepper','½ tsp','2.5 ml','ground black pepper']
   ]],
@@ -36,7 +36,7 @@ const groups = [
 ];
 const steps = [
   {name:'Marinate the chicken',icon:'moon',time:'2–4 hr',
-   text:'In a shallow glass or food-grade plastic container, whisk the olive oil, 3 cloves of minced garlic, {1½ tsp|7.5 ml} Italian seasoning, paprika, Dijon and {½ tsp|2.5 ml} pepper. Unfold the fresh boneless thighs, coat both sides and lay them flat. Cover tightly and <strong>refrigerate for 2–4 hours</strong> on the bottom shelf at {40°F|4°C} or below. Wash hands and utensils. Save the garlic and seasonings listed under Orzo and sauce for step 3.',
+   text:'In a shallow glass or food-grade plastic container, whisk the olive oil, 3 cloves of minced garlic, {1½ tsp|7.5 ml} Italian seasoning, {1 tsp|5 ml} regular paprika, Dijon and {½ tsp|2.5 ml} pepper. Save the sauce seasonings for step 3. Coat both sides of the unfolded thighs and lay them flat. Cover tightly and <strong>refrigerate for 2–4 hours</strong> on the bottom shelf at {40°F|4°C} or below. Wash hands and utensils. For best texture, marinate no longer than 24 hours. Cook within 1–2 days of purchase or fridge thawing, including marinade time.',
    items:['thighs','oil','mGarlic','mItalian','paprika','dijon','mPepper'],tools:['Shallow glass or food-grade plastic container with a tight lid']},
   {name:'Heat the oven and crisp the bacon',time:'10–15 min',
    text:'Set the rack at <strong>level 3 of 5</strong> from the bottom, about {10 inches|25 cm} below the broiler. Heat the oven to <strong>{425°F|220°C}</strong>. Use a deep, broiler-safe metal {9 × 13-inch|23 × 33 cm} pan. Crisp the bacon in a skillet over medium heat. Drain, crumble and save half for serving. Pour the fat into a heatproof container and wipe out the skillet for the chicken.',

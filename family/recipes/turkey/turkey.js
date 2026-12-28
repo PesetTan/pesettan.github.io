@@ -7,7 +7,7 @@ const groups = [
     ['egg','1','1','large egg, beaten'],
     ['onion','2 tbsp','30 ml','finely grated onion'],
     ['garlic','1','1','garlic clove, finely grated'],
-    ['paprika','½ tsp','2.5 ml','sweet paprika'],
+    ['paprika','½ tsp','2.5 ml','regular paprika','Use the mild variety labeled “Paprika” on the jar.'],
     ['turkey','1¼ lb','567 g','ground turkey, 93% lean']
   ]],
   ['Tomato glaze', [
@@ -30,7 +30,7 @@ const steps = [
    text:'Soak the panko in the milk for 5 minutes. Meanwhile, stir the tomato paste, applesauce, vinegar and water together in a small bowl. Gently squeeze the grated zucchini in a clean towel to remove excess water. Use {½ cup|75 g} after squeezing.',
    items:['panko','milk','paste','apple','vinegar','water','zucchini'],tools:['Two bowls and a clean towel']},
   {name:'Shape eight small loaves',time:'8 min',
-   text:'Mix the egg, zucchini, onion, garlic and paprika into the soaked crumbs. Fold in the turkey just until combined. With damp hands, shape <strong>8 equal ovals</strong> about {1 inch|2.5 cm} thick. Space them apart on the pan. Wash hands and tools after handling raw turkey.',
+   text:'Mix the egg, zucchini, onion, garlic and {½ tsp|2.5 ml} regular paprika into the soaked crumbs. Fold in the turkey just until combined. With damp hands, shape <strong>8 equal ovals</strong> about {1 inch|2.5 cm} thick. Space them apart on the pan. Wash hands and tools after handling raw turkey.',
    items:['egg','onion','garlic','paprika','turkey'],tools:['Soaked crumbs and grated zucchini']},
   {name:'Glaze and bake',time:'20–28 min',
    text:'Divide the glaze among all 8 loaves, spreading it thinly. Discard any leftover glaze that touched raw turkey. Bake on the middle rack for <strong>20–28 minutes</strong>. Set a timer for 20 minutes. Start the mash as soon as the loaves go in.',

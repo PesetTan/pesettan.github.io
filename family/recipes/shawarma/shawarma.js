@@ -9,7 +9,7 @@ const groups = [
     ['lemon','3 tbsp','45 ml','fresh lemon juice, divided','Use 1 tbsp (15 ml) for the chicken and reserve the rest for serving.'],
     ['cumin','2 tsp','10 ml','ground cumin'],
     ['coriander','1½ tsp','7.5 ml','ground coriander'],
-    ['paprika','1 tsp','5 ml','sweet smoked paprika'],
+    ['paprika','1 tsp','5 ml','regular paprika','Use the mild variety labeled “Paprika” on the jar.'],
     ['cinnamon','¼ tsp','1.25 ml','ground cinnamon']
   ]],
   ['Golden rice', [
@@ -29,7 +29,7 @@ const groups = [
 ];
 const steps = [
   {name:'Marinate the boneless thighs',icon:'moon',time:'4–8 hr',
-   text:'In a shallow glass or food-grade plastic container, mix the Greek yogurt, minced garlic, cumin, coriander, paprika, turmeric, cinnamon and {1 tbsp|15 ml} oil. Add {1 tbsp|15 ml} lemon juice now, or in the last 30 minutes if marinating overnight. Keep the remaining juice and serving yogurt separate. Unfold the thighs, coat both sides and lay them flat. Cover tightly and <strong>refrigerate for 4–8 hours</strong> or overnight on the bottom shelf at {40°F|4°C} or below. Wash hands and utensils.',
+   text:'In a shallow glass or food-grade plastic container, mix the Greek yogurt, minced garlic, cumin, coriander, {1 tsp|5 ml} regular paprika, turmeric, cinnamon and {1 tbsp|15 ml} oil. If cooking within 8 hours, add {1 tbsp|15 ml} lemon juice now. Otherwise, add it only in the last 30 minutes. Keep the remaining juice and serving yogurt separate. Coat both sides of the unfolded thighs and lay them flat. Cover tightly and <strong>refrigerate for 4–8 hours</strong> on the bottom shelf at {40°F|4°C} or below. Wash hands and utensils. Overnight is fine. For best texture, marinate no longer than 24 hours. Cook within 1–2 days of purchase or fridge thawing, including marinade time.',
    items:['chicken','marinadeYogurt','marinadeGarlic','cumin','coriander','paprika','marinadeTurmeric','cinnamon','oil','lemon'],portions:{oil:'{1 tbsp|15 ml} olive oil for the marinade',lemon:'{1 tbsp|15 ml} lemon juice for the marinade'},tools:['Shallow glass or food-grade plastic container with a tight lid']},
   {name:'Rinse the rice and brown the chicken',time:'8–10 min',
    text:'For the oven option, set the rack at level 3 of 5 from the bottom and preheat to {375°F|190°C}. After marinating, rinse the jasmine rice until the water runs nearly clear. Drain well without soaking. Heat the remaining {1 tbsp|15 ml} oil in a deep {12-inch|30 cm} skillet over medium-high. Scrape off excess yogurt and discard the used marinade. Lay the boneless thighs flat, smooth side down. Sear the smooth side until browned, about 6–8 minutes. Check thin pieces early and reduce heat if needed. Move to a plate. The chicken is still partly raw and will finish on the rice.',
