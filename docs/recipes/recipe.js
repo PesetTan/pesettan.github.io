@@ -54,7 +54,9 @@ all('[data-unit]').forEach(b=>b.onclick=()=>{
 });
 find('#print').onclick=()=>window.print();
 const guide=find('#guide');
-let current=storage.get('step',0);
+// Revised instructions can reorder steps without clearing unit or checklist preferences.
+const stepKey=document.body.dataset.stepKey || 'step';
+let current=storage.get(stepKey,0);
 if(!Number.isInteger(current)||current<0||current>=steps.length) current=0;
 function updateStart(){
   find('.start span').textContent=(current?'Resume ':'Start ')+(baking?'baking':'cooking');
@@ -70,7 +72,7 @@ function renderGuide(){
   find('#previous').disabled=current===0;
   find('#next').textContent=current===steps.length-1?'Finish':'Next step';
   find('.guide-content').scrollTop=0;
-  storage.put('step',current);
+  storage.put(stepKey,current);
   updateStart();
 }
 all('.start,.launch').forEach(b=>b.onclick=()=>{
@@ -81,7 +83,7 @@ find('#exit').onclick=()=>guide.close();
 find('#previous').onclick=()=>{if(current>0){current--;renderGuide();}};
 find('#next').onclick=()=>{
   if(current<steps.length-1){current++;renderGuide();return;}
-  current=0;storage.put('step',0);updateStart();guide.close();
+  current=0;storage.put(stepKey,0);updateStart();guide.close();
   find('#toast').textContent=baking?"Enjoy your "+document.body.dataset.dish+"!":"Enjoy your dinner!";
   setTimeout(()=>{find('#toast').textContent='';},3400);
 };
