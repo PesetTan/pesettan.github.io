@@ -1660,6 +1660,21 @@
       "path": "recipes/turkey-glazed.jpg",
       "bytes": 388405,
       "sha256": "e24be907ed7d8601791a53476b488788a0ce249d8b430a8f866b96ca64b2dc5d"
+    },
+    {
+      "path": "recipes/shawarma-preview.webp",
+      "bytes": 85048,
+      "sha256": "cbccf29d6de5dd880a85dd1ccf715ce9be55482214a18d1424e2550907646c3d"
+    },
+    {
+      "path": "recipes/shawarma-sm.jpg",
+      "bytes": 9614,
+      "sha256": "eef8d186eaf63ea2974654b7ce5a524a18b22853e42227240c58fa6902cded1c"
+    },
+    {
+      "path": "recipes/shawarma.jpg",
+      "bytes": 429136,
+      "sha256": "4e71259b8f68a65eaa8aa40a1a5ef716d5acfa42446f91ca3476a9d2d9872fcc"
     }
   ]
 }

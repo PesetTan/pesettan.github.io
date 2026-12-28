@@ -58,8 +58,3 @@ footer.wrap a:hover { text-decoration: underline; }
   .dish img { width: 100%; height: auto; min-height: 0; aspect-ratio: 1.5; }
   .shelf { break-inside: avoid; }
 }
-
-@media (min-width: 741px) {
-  .family-dinners .recipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .family-dinners .dish img { aspect-ratio: 1.95; object-fit: cover; }
-}
