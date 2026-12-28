@@ -20,11 +20,14 @@ const groups = [
   ]]
 ];
 const steps = [
-  {name:'Toast the nuts and brown the butter',time:'12–15 min',
-   text:'For raw walnuts, preheat to <strong>{350°F|175°C}</strong> and toast in one layer on <strong>level 3 of 5</strong> from the bottom for 8–10 minutes. Check often, cool on a plate and turn off the oven. Skip this if already toasted. Combine the sugars in a heatproof bowl. Melt the butter in a {10-inch|25 cm} skillet over medium-high heat. Swirl and scrape until the specks are deep gold and smell nutty, about 1–3 minutes after melting.',
-   items:['walnuts','brown','sugar','butter'],tools:['Sheet pan','Heatproof bowl','{10-inch|25 cm} skillet','Heatproof spatula']},
+  {name:'Toast the walnut halves',time:'8–10 min',
+   text:'Skip this step for pre-toasted nuts. Set the rack at <strong>level 3 of 5</strong> from the bottom and preheat to <strong>{350°F|175°C}</strong>. Spread the walnut halves in one layer on a dry rimmed sheet pan. No oil or butter needed. Toast for <strong>8–10 minutes</strong>, stirring halfway. Check at 7 minutes. As soon as the nuts smell fragrant and the pale ridges turn light gold, tip them onto a cool plate. Turn off the oven and let the nuts cool.',
+   items:['walnuts'],tools:['Rimmed sheet pan','Spatula','Cool plate']},
+  {name:'Brown the butter',time:'4–5 min',
+   text:'Combine the sugars in a heatproof bowl. Melt the butter in a {10-inch|25 cm} skillet over medium-high heat. Swirl the pan and scrape the bottom until the specks are deep gold and smell nutty, about 1–3 minutes after melting.',
+   items:['brown','sugar','butter'],tools:['Heatproof bowl','{10-inch|25 cm} skillet','Heatproof spatula']},
   {name:'Cool the butter and prep the nuts',time:'5 min',
-   text:'Immediately whisk the butter and all its browned bits into the sugars. Cool at least <strong>5 minutes</strong>, until just warm so the eggs will stay smooth. Meanwhile, whisk flour, baking powder, baking soda and salt in a second bowl. Break the toasted nuts into {¼–½-inch|6–13 mm} pieces.',
+   text:'Immediately whisk the butter and all its browned bits into the sugars. Cool at least <strong>5 minutes</strong>, until just warm so the eggs will stay smooth. Meanwhile, whisk flour, baking powder, baking soda and salt in a second bowl. Once cool, break the toasted nuts into {¼–½-inch|6–13 mm} pieces.',
    items:['flour','powder','soda','salt'],tools:['Toasted walnuts','Whisk','Second bowl']},
   {name:'Mix the dough',time:'5 min',
    text:'Whisk the eggs and vanilla into the butter mixture until smooth. Fold in the dry ingredients with a flexible spatula until no flour shows. Fold in both kinds of chips and the cooled walnuts. Keep raw dough away from children and wait until baked to taste it.',

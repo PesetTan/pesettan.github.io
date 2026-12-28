@@ -36,8 +36,8 @@ const groups = [
 ];
 const steps = [
   {name:'Marinate the chicken',icon:'moon',time:'2–4 hr',
-   text:'In a clean bowl, whisk the olive oil, 3 cloves of minced garlic, {1½ tsp|7.5 ml} Italian seasoning, paprika, Dijon and {½ tsp|2.5 ml} pepper. Coat the fresh boneless thighs, cover and <strong>refrigerate for 2–4 hours</strong>. Wash hands and utensils. Save the garlic and seasonings listed under Orzo and sauce for step 3.',
-   items:['thighs','oil','mGarlic','mItalian','paprika','dijon','mPepper'],tools:['Covered bowl or resealable food bag']},
+   text:'In a shallow glass or food-grade plastic container, whisk the olive oil, 3 cloves of minced garlic, {1½ tsp|7.5 ml} Italian seasoning, paprika, Dijon and {½ tsp|2.5 ml} pepper. Unfold the fresh boneless thighs, coat both sides and lay them flat. Cover tightly and <strong>refrigerate for 2–4 hours</strong> on the bottom shelf at {40°F|4°C} or below. Wash hands and utensils. Save the garlic and seasonings listed under Orzo and sauce for step 3.',
+   items:['thighs','oil','mGarlic','mItalian','paprika','dijon','mPepper'],tools:['Shallow glass or food-grade plastic container with a tight lid']},
   {name:'Heat the oven and crisp the bacon',time:'10–15 min',
    text:'Set the rack at <strong>level 3 of 5</strong> from the bottom, about {10 inches|25 cm} below the broiler. Heat the oven to <strong>{425°F|220°C}</strong>. Use a deep, broiler-safe metal {9 × 13-inch|23 × 33 cm} pan. Crisp the bacon in a skillet over medium heat. Drain, crumble and save half for serving. Pour the fat into a heatproof container and wipe out the skillet for the chicken.',
    items:['bacon'],tools:['Broiler-safe metal baking pan','Large skillet','Paper towels']},

@@ -25,14 +25,14 @@ const groups = [
   ]]
 ];
 const steps = [
-  {name:'Dry-brine the day before',icon:'moon',time:'5 min + 24 hr',
-   text:'Skip this step for pre-salted beef. For a plain roast, pat dry and rub <strong>13 g kosher salt total</strong> over the meat and fat. Set bones down on a rack over a tray. Refrigerate uncovered on the bottom shelf at <strong>{40°F|4°C} or below for 24 hours</strong>. Short on time? Apply the salt just before searing instead.',
+  {name:'Dry-brine the roast',icon:'moon',time:'5 min + 24–48 hr',
+   text:'Skip this step for a pre-salted roast. For plain beef, pat dry and rub <strong>13 g kosher salt total</strong> over the meat and fat. Set the roast bones down, fat up, on a wire rack over a rimmed tray. Refrigerate <strong>uncovered on the bottom shelf</strong> at {40°F|4°C} or below for <strong>24–48 hours</strong>. Aim for 36 hours if freshly bought. Include brining in the 3–5 days of fridge storage from purchase. If cooking today, salt just before searing instead.',
    items:['ribeye','brineSalt'],tools:['Wire rack and rimmed tray']},
   {name:'Heat the oven and mix the butter',time:'10–15 min',
    text:'Set the oven rack at <strong>level 2 of 5</strong> from the bottom so the tall roast sits near the oven center. Heat to <strong>{325°F|163°C}</strong>. Mix the butter with the minced garlic, chopped rosemary, thyme leaves and optional Dijon. Fit an oven-safe rack into a shallow metal roasting pan.',
    items:['ribButter','ribGarlic','rosemary','thyme','dijon'],tools:['Small bowl','Roasting pan with rack']},
   {name:'Sear, then spread the butter',time:'6–8 min',
-   text:'Blot the beef dry and add pepper. Heat the avocado oil in a heavy skillet over medium-high. Brown the fat cap and exposed meaty sides for 60–90 seconds each. Set the roast on the roasting rack, <strong>bones down, fat up</strong>. Spread the garlic butter over the top and sides.',
+   text:'Blot any surface moisture. If the roast is still unsalted, apply the 13 g of salt now. Add pepper. Heat the avocado oil in a heavy skillet over medium-high. Brown the fat cap and exposed meaty sides for 60–90 seconds each. Set the roast on the roasting rack, <strong>bones down, fat up</strong>. Spread the garlic butter over the top and sides.',
    items:['ribeye','pepper','oil'],portions:{ribeye:'Seasoned bone-in roast'},tools:['Heavy skillet and tongs','Prepared garlic butter']},
   {name:'Start the roast uncovered',icon:'therm',time:'92–100 min total',
    text:'If using an oven-safe probe, insert it from the side into the thickest meat, clear of bone and fat. Roast uncovered at <strong>{325°F|163°C}</strong>. Set timers for <strong>20, 45 and 75 minutes</strong> from now. Prep the vegetables while the roast cooks. Steps 5–7 are part of the 92–100 minutes of roasting.',
