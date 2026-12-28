@@ -67,7 +67,11 @@ function renderGuide(){
   find('#duration').textContent=step.time;
   find('#step-title').textContent=step.name;
   find('#direction').innerHTML=measure(step.text);
-  find('#needed').innerHTML=[...step.items.map(key=>formatIngredient(ingredients.find(i=>i[0]===key),true)),...(step.tools||[]).map(measure)].map(x=>'<li>'+x+'</li>').join('');
+  // A step may use part of a batch or something prepared earlier.
+  const needed=step.items.map(key=>step.portions?.[key]
+    ? measure(step.portions[key])
+    : formatIngredient(ingredients.find(i=>i[0]===key),true));
+  find('#needed').innerHTML=[...needed,...(step.tools||[]).map(measure)].map(x=>'<li>'+x+'</li>').join('');
   find('.segments').innerHTML=steps.map((_,i)=>'<span class="'+(i<=current?'filled':'')+'"></span>').join('');
   find('#previous').disabled=current===0;
   find('#next').textContent=current===steps.length-1?'Finish':'Next step';
@@ -104,5 +108,5 @@ filters.forEach(button=>button.addEventListener('click',()=>{
     row.hidden=key!=='all'&&!row.dataset.tags.split(' ').includes(key);
     if(!row.hidden) total++;
   }
-  find('.match-count').textContent=key==='all'?'Showing all 10 comparison recipes':'Showing '+total+' of 10 recipes';
+  find('.match-count').textContent=key==='all'?'Showing all '+comparisonRows.length+' comparison recipes':'Showing '+total+' of '+comparisonRows.length+' recipes';
 }));

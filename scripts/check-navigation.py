@@ -54,9 +54,8 @@ for route, page in pages.items():
     if route.startswith('/recipes/'):
         assert recipes <= page.links, f'Missing recipe link in {route}'
         if route in recipes:
-            assert {'ingredients', 'instructions'} <= page.ids, route
-            if route in {'/recipes/turkey/', '/recipes/salmon/', '/recipes/shawarma/'}:
-                assert 'toddler' in page.ids and '#toddler' in page.links, route
+            assert {'ingredients', 'instructions', 'toddler'} <= page.ids, route
+            assert {'#ingredients', '#instructions', '#toddler'} <= page.links, route
     for url in page.links:
         target = urlsplit(urljoin(route, url))
         if target.netloc or target.scheme or target.path in projects:

@@ -8,7 +8,7 @@ const groups = [
     ['onion','2 tbsp','30 ml','finely grated onion'],
     ['garlic','1','1','garlic clove, finely grated'],
     ['paprika','½ tsp','2.5 ml','sweet paprika'],
-    ['turkey','1¼ lb','565 g','ground turkey, 93% lean']
+    ['turkey','1¼ lb','567 g','ground turkey, 93% lean']
   ]],
   ['Tomato glaze', [
     ['paste','3 tbsp','45 ml','no-salt-added tomato paste'],
@@ -17,30 +17,30 @@ const groups = [
     ['water','1 tbsp','15 ml','water']
   ]],
   ['Sweet potato mash', [
-    ['potato','1½ lb','680 g','orange sweet potatoes, peeled and diced'],
+    ['potato','1½ lb','680 g','orange sweet potatoes','Weigh before peeling. Cut into 1-inch (2.5 cm) cubes.'],
     ['butter','1 tbsp','14 g','unsalted butter'],
     ['season','','','Salt and black pepper for the adults, to taste']
   ]]
 ];
 const steps = [
-  {name:'Set up the oven and mash',icon:'therm',time:'10 min',
-   text:'Set the rack at <strong>level 3 of 5</strong> from the bottom. Heat to <strong>{375°F|190°C}</strong>. Line a rimmed sheet pan with parchment. Cover the {1-inch|2.5 cm} sweet potato cubes with cold water in a saucepan. Leave the heat off for now.',
+  {name:'Heat the oven and prep the potatoes',icon:'therm',time:'10 min',
+   text:'Set the rack at <strong>level 3 of 5</strong> from the bottom. Heat to <strong>{375°F|190°C}</strong>. Line a rimmed sheet pan with parchment. Peel the sweet potatoes, cut into {1-inch|2.5 cm} cubes and cover with cold water in a saucepan. Leave the heat off for now.',
    items:['potato'],tools:['Rimmed sheet pan and parchment','Medium saucepan']},
   {name:'Soak the crumbs and mix the glaze',time:'5 min',
-   text:'Soak the panko in the milk for 5 minutes. Meanwhile, stir the tomato paste, applesauce, vinegar and water together in a small bowl. Squeeze the grated zucchini in a clean towel until it stops dripping.',
+   text:'Soak the panko in the milk for 5 minutes. Meanwhile, stir the tomato paste, applesauce, vinegar and water together in a small bowl. Gently squeeze the grated zucchini in a clean towel to remove excess water. Use {½ cup|75 g} after squeezing.',
    items:['panko','milk','paste','apple','vinegar','water','zucchini'],tools:['Two bowls and a clean towel']},
   {name:'Shape eight small loaves',time:'8 min',
    text:'Mix the egg, zucchini, onion, garlic and paprika into the soaked crumbs. Fold in the turkey just until combined. With damp hands, shape <strong>8 equal ovals</strong> about {1 inch|2.5 cm} thick. Space them apart on the pan. Wash hands and tools after handling raw turkey.',
    items:['egg','onion','garlic','paprika','turkey'],tools:['Soaked crumbs and grated zucchini']},
-  {name:'Start the loaves',time:'2 min',
-   text:'Spoon the glaze over the loaves and spread it thinly. Discard any glaze that touched raw meat. Bake on the middle rack for about 20–28 minutes. Set a timer for 20 minutes and start the mash right away.',
+  {name:'Glaze and bake',time:'20–28 min',
+   text:'Divide the glaze among all 8 loaves, spreading it thinly. Discard any leftover glaze that touched raw turkey. Bake on the middle rack for <strong>20–28 minutes</strong>. Set a timer for 20 minutes. Start the mash as soon as the loaves go in.',
    items:[],tools:['Prepared tomato glaze']},
-  {name:'Make the mash while the turkey bakes',time:'15–20 min',
-   text:'As soon as the loaves go in, bring the potatoes to a boil. Simmer for 12–15 minutes, until very soft. Save a little cooking water, then drain. Mash with the butter and add the warm water a spoonful at a time until smooth.',
+  {name:'Make the mash',time:'While baking',
+   text:'Bring the potatoes to a boil. Simmer for 12–15 minutes, until very soft. Save a little cooking water, then drain. Mash with the butter and enough cooking water to make a smooth purée. Check the turkey when the timer rings, even if the mash is still cooking.',
    items:['butter'],tools:['Prepared sweet potatoes','Colander and potato masher']},
   {name:'Check each loaf',time:'5 min rest',
-   text:'At 20 minutes, insert a thermometer sideways into the center of each loaf. Keep baking any below <strong>{165°F|74°C}</strong>, checking every few minutes until they reach that temperature. Rest for 5 minutes.',
-   items:[],tools:['Instant-read thermometer']},
+   text:'After 20 minutes of baking, insert a thermometer sideways into the center of each loaf. Transfer those at <strong>{165°F|74°C}</strong> to a clean plate. Keep baking the rest and recheck every 2–3 minutes with a clean thermometer. Rest each cooked loaf for 5 minutes.',
+   items:[],tools:['Instant-read thermometer','Clean plate']},
   {name:'Serve a soft toddler portion',time:'3 min',
    text:'Finely crumble some fully cooked turkey, removing any firm edges. Stir a little mash into the crumbs to moisten them. Cool to a comfortable temperature and offer a small portion with extra mash. Have your child sit upright and stay with them as they eat. Season the adult plates separately.',
    items:['season'],tools:['Clean fork and a small plate']}

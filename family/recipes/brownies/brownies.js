@@ -1,7 +1,7 @@
 'use strict';
 const groups = [
   ['Chocolate & butter', [
-    ['butter','8 tbsp','113 g','unsalted butter','Cut into chunks.'],
+    ['butter','8 tbsp','113 g','unsalted butter','Cut into chunks. Use a little extra to grease the pan.'],
     ['cocoa','2 tbsp','11 g','unsweetened Dutch-process cocoa','Sift out any lumps.'],
     ['bar','2 oz','57 g','unsweetened baking chocolate','Use a 100% cacao bar, finely chopped.']
   ]],
@@ -13,15 +13,15 @@ const groups = [
     ['flour','¼ cup','31 g','all-purpose flour','Spoon lightly into the cup and level.']
   ]],
   ['Optional crunch', [
-    ['nuts','¾ cup','85 g','coarsely chopped walnuts','Toast and cool before folding in.']
+    ['nuts','¾ cup','85 g','coarsely chopped walnuts, optional','Omit for a batch to share with a toddler.']
   ]]
 ];
 const steps = [
   {name:'Line the pan',time:'5 min',
    text:'Set the rack at <strong>level 3 of 5</strong>, counting from the bottom. Preheat the oven to <strong>{325°F|165°C}</strong>. Lightly grease <strong>{an 8-inch|a 20 cm} square light-colored metal pan</strong>. Line it with parchment, leaving two ends long enough to use as handles.',
    items:[],tools:['{8-inch|20 cm} square metal pan','Parchment paper','A little butter for the pan']},
-  {name:'Toast the walnuts',time:'3–5 min',
-   text:'If using nuts, stir them in a dry skillet over medium-low heat until fragrant and just golden. Tip them onto a plate immediately. Let them cool while you mix the batter.',
+  {name:'Toast the walnuts if using',time:'3–5 min',
+   text:'Skip this step for a batch without nuts. Otherwise, stir the walnuts in a dry skillet over medium-low heat until fragrant and just golden. Tip them onto a plate immediately. Let them cool while you mix the batter.',
    items:['nuts'],tools:['Small skillet','Plate']},
   {name:'Bloom the cocoa',time:'3 min',
    text:'Melt the butter in a small saucepan over low heat. Remove it from the heat and whisk the cocoa into the hot butter for 20 seconds. Stir in the chopped chocolate until the mixture is smooth. Let it cool to warm while you whisk the eggs.',
@@ -30,12 +30,12 @@ const steps = [
    text:'In a bowl, beat the eggs, sugar, vanilla and salt with a hand mixer on medium until glossy and slightly thickened. Lift the beaters. The mixture should leave a brief ribbon on the surface. Slowly whisk in the warm chocolate mixture by hand.',
    items:['eggs','sugar','vanilla','salt'],tools:['Large mixing bowl','Hand mixer or a whisk and a few extra minutes','Warm chocolate mixture']},
   {name:'Fold in the flour',time:'2 min',
-   text:'Sprinkle the flour over the bowl. Use a flexible spatula to sweep along the bottom and fold the batter over itself. Add the cooled nuts with the last few strokes. Stop as soon as the white streaks disappear. Spread evenly into the corners of the pan.',
+   text:'Sprinkle the flour over the bowl. Use a flexible spatula to sweep along the bottom and fold the batter over itself. If using walnuts, fold them in with the last few strokes. Stop as soon as the white streaks disappear. Spread evenly into the corners of the pan. Wait until baked to taste the batter.',
    items:['flour'],tools:['Spatula','Cooled walnuts, if using','Prepared pan']},
   {name:'Check the center early',time:'30–40 min',
    text:'Center the pan on <strong>level 3</strong> and bake at <strong>{325°F|165°C}</strong>. Start checking at 30 minutes. The edges should be set and a toothpick in the center should pick up <strong>moist crumbs</strong>. If you see wet batter, check again in 2–3 minutes. A completely dry pick usually means a firmer brownie.',
    items:[],tools:['Toothpick','Oven mitts']},
   {name:'Cool before cutting',time:'About 2 hours',
-   text:'Put the pan on a rack and cool completely, about <strong>2 hours</strong>. Lift out the slab using the parchment. Slice into a four-by-four grid for 16 squares, wiping the blade clean between cuts.',
+   text:'Put the pan on a rack and cool completely, about <strong>2 hours</strong>. Lift out the slab using the parchment. Slice into a four-by-four grid for 16 squares, wiping the blade between cuts. For a toddler, offer only small soft pieces from a batch made without nuts.',
    items:[],tools:['Wire rack','Cutting board','Sharp knife']}
 ];
