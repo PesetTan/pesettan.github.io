@@ -36,7 +36,7 @@ const groups = [
 ];
 const steps = [
   {name:'Marinate the chicken',icon:'moon',time:'2–4 hr',
-   text:'For the rotisserie shortcut, skip this step and step 4. Use {2 cups|225 g} shredded cooked chicken in step 6. For fresh thighs, whisk the oil, minced garlic, Italian seasoning, paprika, Dijon and pepper. Coat the thighs, cover and <strong>refrigerate for 2–4 hours</strong>. Wash hands and utensils.',
+   text:'For the rotisserie shortcut, skip this step and step 4. Use {2 cups|225 g} shredded cooked chicken in step 6. Unfold the boneless, skinless thighs and trim excess fat. Whisk the oil, minced garlic, Italian seasoning, paprika, Dijon and pepper. Coat the thighs, cover and <strong>refrigerate for 2–4 hours</strong>. Wash hands and utensils.',
    items:['thighs','oil','mGarlic','mItalian','paprika','dijon','mPepper'],tools:['Covered bowl or resealable food bag']},
   {name:'Heat the oven and crisp the bacon',time:'10–15 min',
    text:'Set the rack at <strong>level 3 of 5</strong> from the bottom, about {10 inches|25 cm} below the broiler. Heat the oven to <strong>{425°F|220°C}</strong>. Use a deep, broiler-safe metal {9 × 13-inch|23 × 33 cm} pan. Crisp the bacon in a skillet over medium heat. Drain, crumble and save half for serving. Drain the fat and wipe the skillet clean.',
@@ -44,8 +44,8 @@ const steps = [
   {name:'Start the covered bake',time:'25–30 min',
    text:'Drain the sun-dried tomatoes, saving {1 tbsp|15 ml} oil. In the baking pan whisk the paste into {3 cups|710 ml} stock. Stir in the sauce garlic, Italian seasoning, pepper and drained tomatoes. Spread dry orzo under the liquid, seal with foil and <strong>bake for 25 minutes</strong>. Do steps 4 and 5 while it bakes.',
    items:['dried','stock','paste','garlic','italian','pepper','orzo'],tools:['Whisk and foil','Small bowl for tomato oil']},
-  {name:'Sear and cook the thighs',time:'10–15 min',
-   text:'Heat the skillet over medium. Lift the thighs out, let excess marinade drip off and discard it. Lay the thighs flat in the skillet. Cook about 5–7 minutes per side, reducing the heat if the garlic darkens. Check the thickest part of each thigh for <strong>{165°F|74°C}</strong>. Use clean tongs and a clean board. Rest briefly and chop into small pieces.',
+  {name:'Cook the boneless thighs',time:'10–15 min',
+   text:'Heat the skillet over medium. Lift the thighs out, let excess marinade drip off and discard it. Lay the thighs flat in a single layer. Cook about 5–7 minutes per side, checking thin pieces early. Reduce the heat if the garlic darkens. Cook each thigh to <strong>{165°F|74°C}</strong> in the thickest part. Use clean tongs and a clean board. Rest briefly and chop into small pieces.',
    items:['thighs'],tools:['Skillet','Instant-read thermometer','Clean board and tongs']},
   {name:'Steam the broccoli',time:'5 min',
    text:'Steam the florets for 2 minutes, then drain and pat dry. For a toddler, steam a few pieces longer until easily mashed. Quarter the tomatoes lengthwise, chop the spinach and warm the remaining {1 cup|240 ml} stock.',

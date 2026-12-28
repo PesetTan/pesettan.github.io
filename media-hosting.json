@@ -1675,6 +1675,21 @@
       "path": "recipes/shawarma.jpg",
       "bytes": 429136,
       "sha256": "4e71259b8f68a65eaa8aa40a1a5ef716d5acfa42446f91ca3476a9d2d9872fcc"
+    },
+    {
+      "path": "recipes/ribeye-preview.webp",
+      "bytes": 79882,
+      "sha256": "4555e68275f8ed624f59eeee816950c8f5842bb7eb8fc2adcc1f6bcca9b5c989"
+    },
+    {
+      "path": "recipes/ribeye-sm.jpg",
+      "bytes": 8157,
+      "sha256": "a6831eb6a2e87ad69d78db398a00b30a02ba6fee7d0e594f50c17634f15321ca"
+    },
+    {
+      "path": "recipes/ribeye.jpg",
+      "bytes": 417568,
+      "sha256": "ead5f473a81d5de6f56c90fd9b789833bd4f7475910e86b2da86fd3108a27672"
     }
   ]
 }

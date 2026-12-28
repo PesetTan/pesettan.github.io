@@ -1,7 +1,7 @@
 'use strict';
 const groups = [
   ['Chicken and yogurt marinade', [
-    ['chicken','1½ lb','680 g','boneless, skinless chicken thighs','Choose four similar pieces and trim excess fat.'],
+    ['chicken','1½ lb','680 g','boneless, skinless chicken thighs','Choose pieces of similar thickness. Unfold and trim excess fat before marinating.'],
     ['marinadeYogurt','¼ cup','60 g','plain whole-milk Greek yogurt, pasteurized','For the marinade only. Keep the yogurt for serving separate.'],
     ['oil','2 tbsp','30 ml','olive oil, divided','Use half for the marinade and half for searing.'],
     ['marinadeGarlic','3 cloves','3 cloves','garlic, minced'],
@@ -28,11 +28,11 @@ const groups = [
   ]]
 ];
 const steps = [
-  {name:'Marinate the thighs',icon:'moon',time:'4–8 hr',
+  {name:'Marinate the boneless thighs',icon:'moon',time:'4–8 hr',
    text:'Mix the Greek yogurt, minced garlic, cumin, coriander, paprika, turmeric, cinnamon and {1 tbsp|15 ml} oil. Add {1 tbsp|15 ml} lemon juice now, or in the last 30 minutes if marinating overnight. Keep the remaining juice and serving yogurt separate. Coat the thighs, cover and <strong>refrigerate for 4–8 hours</strong> or overnight. Wash hands and utensils.',
    items:['chicken','marinadeYogurt','marinadeGarlic','cumin','coriander','paprika','marinadeTurmeric','cinnamon','oil','lemon'],tools:['Covered bowl or resealable food bag']},
   {name:'Rinse the rice and brown the chicken',time:'8–10 min',
-   text:'When ready to cook, rinse the jasmine rice until the water runs nearly clear. Drain well without soaking. Heat the remaining {1 tbsp|15 ml} oil in a deep {12-inch|30 cm} skillet over medium-high. Scrape excess yogurt off the thighs and discard the used marinade. Sear smooth side down for 6–8 minutes, reducing heat if needed. Transfer to a plate. The chicken will finish cooking on the rice.',
+   text:'When ready to cook, rinse the jasmine rice until the water runs nearly clear. Drain well without soaking. Heat the remaining {1 tbsp|15 ml} oil in a deep {12-inch|30 cm} skillet over medium-high. Scrape off excess yogurt and discard the used marinade. Lay the boneless thighs flat, smooth side down. Sear until browned, about 6–8 minutes. Check thin pieces early and reduce heat if needed. Transfer to a plate. The chicken will finish cooking on the rice.',
    items:['rice','oil','chicken'],tools:['Fine sieve','Deep skillet with tight lid','Tongs and plate']},
   {name:'Toast the jasmine rice',time:'5 min',
    text:'Keep the golden drippings and wipe away any burnt spices. Turn the heat to medium. Soften the yellow onion for 3–4 minutes, stirring to loosen the browned bits. Stir in the garlic and turmeric for 20 seconds, then the drained rice for 1 minute. Each grain should glisten.',
