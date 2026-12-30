@@ -1735,6 +1735,21 @@
       "path": "recipes/pitas.jpg",
       "bytes": 316751,
       "sha256": "ee9da80a15138bc298c2d2dd3745d775f5b7aaf980477b086037fc20a6ee529f"
+    },
+    {
+      "path": "recipes/burritos-jasmine-preview.webp",
+      "bytes": 51294,
+      "sha256": "40c1720ac25c39d470684c3bbe9221ef35a26337e3466e0b490d3490853e940d"
+    },
+    {
+      "path": "recipes/burritos-jasmine-sm.jpg",
+      "bytes": 7703,
+      "sha256": "9887e6dd6f311d0b9d8a2c5b6e8811ff2d406e261d3bac314bb499046dde326b"
+    },
+    {
+      "path": "recipes/burritos-jasmine.jpg",
+      "bytes": 293707,
+      "sha256": "4b1dbd5e9c31580973de2368e154bc0c8806cf63ea279cd2544dddc31a1a1fb2"
     }
   ]
 }
