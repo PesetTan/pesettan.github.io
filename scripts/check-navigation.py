@@ -10,7 +10,8 @@ destinations = {'/recipes/', '/alyna/', '/daisy/', '/alyna/birthday-2027/',
 recipes = {f'/recipes/{p.parent.name}/' for p in (docs / 'recipes').glob('*/index.html')}
 sources = docs.parent / 'family' / 'recipes'
 assert recipes == {f'/recipes/{p.parent.name}/' for p in sources.glob('*/index.html')}
-assert {'/recipes/tenderloin/', '/recipes/shawarma/'} <= recipes
+lunches = {'/recipes/burritos/', '/recipes/pitas/', '/recipes/cheddar/'}
+assert {'/recipes/tenderloin/', '/recipes/shawarma/'} | lunches <= recipes
 routes = (destinations - projects - {'/alyna/birthday-2027/'}) | recipes | {'/'}
 
 
@@ -53,6 +54,10 @@ for route, page in pages.items():
     assert 'family-header' not in page.ids, f'Unfilled header in {route}'
     if route.startswith('/recipes/'):
         assert recipes <= page.links, f'Missing recipe link in {route}'
+        if route == '/recipes/':
+            assert 'quick-lunches' in page.ids and '#quick-lunches' in page.links
+        if route in lunches:
+            assert 'notes' in page.ids and '#notes' in page.links, route
         if route in recipes:
             assert {'ingredients', 'instructions', 'toddler'} <= page.ids, route
             assert {'#ingredients', '#instructions', '#toddler'} <= page.links, route

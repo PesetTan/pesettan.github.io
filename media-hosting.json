@@ -1690,6 +1690,51 @@
       "path": "recipes/ribeye.jpg",
       "bytes": 417568,
       "sha256": "ead5f473a81d5de6f56c90fd9b789833bd4f7475910e86b2da86fd3108a27672"
+    },
+    {
+      "path": "recipes/burritos-preview.webp",
+      "bytes": 54554,
+      "sha256": "686afabcd2c408ca0a5073c45b9f7b87ce898eafaeea2688c0ad0c16ddef3c2f"
+    },
+    {
+      "path": "recipes/burritos-sm.jpg",
+      "bytes": 7867,
+      "sha256": "356261b5fc9dab0822dbcc274e46ca18177de776e4550be8248af8085157a71f"
+    },
+    {
+      "path": "recipes/burritos.jpg",
+      "bytes": 273695,
+      "sha256": "ad401688f34edb60ff4093b5e8ca380e24cba6304a71eb215527ca073e0cf5c9"
+    },
+    {
+      "path": "recipes/cheddar-preview.webp",
+      "bytes": 67544,
+      "sha256": "21215245694ad2e1c40e09943ae24c1628d14c31899c8461f9f685c113dfba1a"
+    },
+    {
+      "path": "recipes/cheddar-sm.jpg",
+      "bytes": 8907,
+      "sha256": "2b29095e8244b5bb3a4813f2def20c7692960db65c08baab98994faba240f86b"
+    },
+    {
+      "path": "recipes/cheddar.jpg",
+      "bytes": 293435,
+      "sha256": "907d905b16659396b108bfdb3650039d0f8765888636b93e081cf614feb61751"
+    },
+    {
+      "path": "recipes/pitas-preview.webp",
+      "bytes": 70066,
+      "sha256": "162fffea61bb46f6381663c4505fa28ad10ad8b11d79c6050ca4728a863f1676"
+    },
+    {
+      "path": "recipes/pitas-sm.jpg",
+      "bytes": 8762,
+      "sha256": "61f75056f4019e55c77228d17c9c46423b9a6ca9089243e6e08682b3d6b92274"
+    },
+    {
+      "path": "recipes/pitas.jpg",
+      "bytes": 316751,
+      "sha256": "ee9da80a15138bc298c2d2dd3745d775f5b7aaf980477b086037fc20a6ee529f"
     }
   ]
 }

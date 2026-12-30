@@ -88,7 +88,7 @@ find('#previous').onclick=()=>{if(current>0){current--;renderGuide();}};
 find('#next').onclick=()=>{
   if(current<steps.length-1){current++;renderGuide();return;}
   current=0;storage.put(stepKey,0);updateStart();guide.close();
-  find('#toast').textContent=baking?"Enjoy your "+document.body.dataset.dish+"!":"Enjoy your dinner!";
+  find('#toast').textContent=baking ? "Enjoy your "+document.body.dataset.dish+"!" : document.body.dataset.meal === "lunch" ? "Enjoy your lunch!" : "Enjoy your dinner!";
   setTimeout(()=>{find('#toast').textContent='';},3400);
 };
 guide.addEventListener('keydown',e=>{

@@ -58,3 +58,20 @@ footer.wrap a:hover { text-decoration: underline; }
   .dish img { width: 100%; height: auto; min-height: 0; aspect-ratio: 1.5; }
   .shelf { break-inside: avoid; }
 }
+
+.shelf-links {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:.35rem clamp(1.25rem,3vw,2.8rem);
+  margin:-.45rem auto clamp(2rem,3.7vw,3.25rem);
+  padding-block:.55rem;
+  border-block:1px solid var(--line);
+}
+.shelf-links a { color:var(--forest); font-weight:600; font-size:.95rem; text-decoration:none; display:flex; align-items:center; min-height:44px; }
+.shelf-links a:is(:focus-visible,:hover) { text-decoration:underline; text-underline-offset:.3em; }
+@media screen and (max-width:680px) {
+  .shelf-links { display:grid; grid-template-columns:auto auto; justify-content:space-evenly; gap:0 .65rem; margin-bottom:1.65rem; padding-block:.2rem; }
+  .shelf-links a { font-size:.875rem; }
+}
+@media print { .shelf-links { display:none; } }
