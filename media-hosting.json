@@ -1855,6 +1855,21 @@
       "path": "recipes/chicken-wraps.jpg",
       "bytes": 231298,
       "sha256": "0f30ffd22598a91e13029cd758639f42203521a843f73718644a934a38535e1d"
+    },
+    {
+      "path": "recipes/skillet-spiced-preview.webp",
+      "bytes": 72452,
+      "sha256": "e8eae37eef843fe06e0c3fac8018030d6537732b887d1ba641d4fe2f2faf9539"
+    },
+    {
+      "path": "recipes/skillet-spiced-sm.jpg",
+      "bytes": 8928,
+      "sha256": "55ed702846deb926a2ceb6688a1fee226eb9b34ca7af3c2b710879843b0898b5"
+    },
+    {
+      "path": "recipes/skillet-spiced.jpg",
+      "bytes": 331484,
+      "sha256": "5b42076b9d24f009bbc599b80c92a67d60350a2c6170c91e5d85575582c980b6"
     }
   ]
 }
