@@ -1795,6 +1795,21 @@
       "path": "recipes/miso.jpg",
       "bytes": 336464,
       "sha256": "a347f9ddb2351cb6d37be4241fab0fa0f9088d107f5d930df0e2a828b1c4147b"
+    },
+    {
+      "path": "recipes/tamago-preview.webp",
+      "bytes": 53360,
+      "sha256": "9051d3b00b3ee66cb29af73434a5b5f5496bd7d5bbc956e23cedd9b243b4e381"
+    },
+    {
+      "path": "recipes/tamago-sm.jpg",
+      "bytes": 6934,
+      "sha256": "34de737904f6c26af977c4258b8ba5ab1e78ed496815b4e59aa98bd5817bd0f9"
+    },
+    {
+      "path": "recipes/tamago.jpg",
+      "bytes": 252147,
+      "sha256": "ac209a068155efe30c1ed390a88a5619a04ec2a7c13e33f99b4a8e9971958ef4"
     }
   ]
 }
