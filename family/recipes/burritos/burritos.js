@@ -1,17 +1,20 @@
 'use strict';
 const groups = [
-  ["Garlic butter jasmine rice", [
-    ["jasmine","1⅓ cups","200 g","cooked white jasmine rice","Use fresh hot rice or rice chilled within 1 hour and refrigerated for less than 24 hours. Reheat only once."],
-    ["riceButter","1 tbsp","14 g","unsalted butter"],
-    ["garlicPowder","¼ tsp","1.25 ml","garlic powder","Use plain garlic powder, not garlic salt."],
-    ["riceSalt","⅛ tsp","0.75 g","fine sea salt for the rice","Skip if the rice is already salted."],
-    ["riceWater","1 tbsp","15 ml","water, only for reheating cold rice"]
+  ["Mexican red rice", [
+    ["jasmine","1⅓ cups","200 g","cooked white jasmine rice","Measure before seasoning. For the dry rice option, see Kitchen notes before starting."],
+    ["riceOil","2 tsp","10 ml","olive oil for the rice"],
+    ["riceOnion","2 tbsp","20 g","finely minced white onion"],
+    ["riceGarlic","1 small clove","1 small clove","garlic, finely grated for the rice"],
+    ["ricePaste","1 tbsp","16 g","no-salt-added tomato paste"],
+    ["riceCumin","¼ tsp","1.25 ml","ground cumin for the rice"],
+    ["riceBroth","2 tbsp","30 ml","unsalted vegetable broth","For the quick method with cooked rice."],
+    ["riceSalt","⅛ tsp","0.75 g","fine sea salt for the rice","Skip if the rice or broth is salted."]
   ]],
   ["Spiced pinto beans", [
     ["beans","1 can (15 oz)","1 can (425 g)","no-salt-added pinto beans, rinsed and drained","About 1½ cups (250 g) after draining."],
-    ["oil","2 tsp","10 ml","olive oil"],
-    ["garlic","1 clove","1 clove","garlic, finely grated"],
-    ["cumin","¾ tsp","3.75 ml","ground cumin"],
+    ["oil","2 tsp","10 ml","olive oil for the beans"],
+    ["garlic","1 clove","1 clove","garlic, finely grated for the beans"],
+    ["cumin","¾ tsp","3.75 ml","ground cumin for the beans"],
     ["paprika","½ tsp","2.5 ml","mild paprika"],
     ["beanSalt","¼ tsp","1.5 g","fine sea salt for the beans","Omit if the beans are already salted."],
     ["water","3 tbsp","45 ml","water for the beans"]
@@ -25,34 +28,42 @@ const groups = [
 const steps = [
   {
     name: "Prep the filling",
-    time: "3 min",
-    text: "Measure {1⅓ cups|200 g} cooked white jasmine rice. For lunch now, use fresh hot rice or rice chilled within 1 hour and refrigerated for less than 24 hours. For the freezer, start with freshly cooked rice. Rinse and drain the beans, grate the garlic clove and shred the cheddar.",
-    items: ["jasmine","beans","garlic","cheddar"],
-    tools: ["Fine sieve","Grater","Measuring cup or scale"]
+    time: "4 min",
+    text: "Rinse and drain the beans, mince the onion, grate the two garlic cloves separately and shred the cheddar. <strong>For the quick version,</strong> measure {1⅓ cups|200 g} cooked jasmine rice. Use fresh hot rice or rice chilled within 1 hour and refrigerated for less than 24 hours. Use only freshly cooked rice for freezer batches. <strong>Starting with dry rice?</strong> Make the rice as directed in Kitchen notes, cooking the beans in step 2 while it simmers. Then go straight to step 5.",
+    items: ["jasmine","beans","riceOnion","riceGarlic","garlic","cheddar"],
+    tools: ["Fine sieve","Knife and board","Grater","Measuring cup or scale"]
   },
   {
     name: "Mash the spiced beans",
     time: "5 min",
-    text: "Warm the oil over medium heat in a {12-inch|30 cm} skillet. Stir the grated garlic, cumin and paprika for 20 seconds until fragrant. Add the beans, {3 tbsp|45 ml} water and {¼ tsp|1.5 g} salt if the beans are unsalted. Simmer 3–4 minutes, pressing about half the beans against the skillet until creamy. A spoon should leave a trail. Transfer to a bowl and wipe the skillet clean. Spread any beans for freezing in a shallow dish and chill promptly.",
+    text: "Warm {2 tsp|10 ml} oil over medium heat in a {12-inch|30 cm} skillet. Stir the larger grated garlic clove, {¾ tsp|3.75 ml} cumin and the paprika for 20 seconds until fragrant. Add the beans, {3 tbsp|45 ml} water and {¼ tsp|1.5 g} salt if the beans are unsalted. Simmer 3–4 minutes, pressing about half the beans against the skillet until creamy. A spoon should leave a trail. Transfer to a bowl and wipe the skillet clean. Spread any beans for freezing in a shallow dish and chill promptly.",
     items: ["oil","garlic","cumin","paprika","beans","water","beanSalt"],
-    portions: {"beans":"Drained pinto beans from step 1","garlic":"Grated garlic clove from step 1"},
+    portions: {"beans":"Drained pinto beans from step 1","garlic":"Larger grated garlic clove from step 1"},
     tools: ["Large skillet","Wooden spoon and bowl"]
   },
   {
-    name: "Make garlic butter jasmine rice",
+    name: "Cook the tomato base",
     time: "3 min",
-    text: "If using chilled rice for lunch, sprinkle it with up to {1 tbsp|15 ml} water. Cover loosely and microwave in 45-second bursts, stirring until it reaches {165°F|74°C} throughout. For fresh hot rice, skip reheating. In a separate bowl, melt {1 tbsp|14 g} butter in short microwave bursts. Stir in {¼ tsp|1.25 ml} garlic powder and {⅛ tsp|0.75 g} salt if the rice is unsalted. Gently fluff the garlic butter through the hot rice with a fork. <strong>For freezing,</strong> spread the seasoned fresh rice in a shallow layer and chill within 1 hour of cooking.",
-    items: ["jasmine","riceWater","riceButter","garlicPowder","riceSalt"],
+    text: "If you made the Mexican rice from scratch, go to step 5. In the same skillet, warm {2 tsp|10 ml} oil over medium heat. Soften the minced onion for 2 minutes. Add the small grated garlic clove, {1 tbsp|16 g} tomato paste and {¼ tsp|1.25 ml} cumin. Stir for 30–60 seconds until the paste turns brick red and smells sweet. Lower the heat if it starts to catch.",
+    items: ["riceOil","riceOnion","riceGarlic","ricePaste","riceCumin"],
+    portions: {"riceOnion":"Minced onion from step 1","riceGarlic":"Small grated garlic clove from step 1"},
+    tools: ["Wiped skillet and spatula"]
+  },
+  {
+    name: "Finish the Mexican rice",
+    time: "4 min",
+    text: "Stir {2 tbsp|30 ml} broth and {⅛ tsp|0.75 g} salt into the tomato base. Skip the salt if the broth or rice is salted. Fold in the jasmine rice, breaking up clumps gently. Cover over medium-low heat until hot, about 2–3 minutes. If starting with chilled rice, stir and check for <strong>{165°F|74°C} throughout</strong>. Give it longer if needed. Uncover and stir until the grains are evenly red and no liquid pools in the pan. Transfer to a bowl and wipe the skillet clean. For freezing, spread freshly made rice in a shallow layer and chill within 1 hour of cooking.",
+    items: ["riceBroth","riceSalt","jasmine"],
     portions: {"jasmine":"Cooked jasmine rice from step 1"},
-    tools: ["Microwave-safe bowls and vented cover","Fork and instant-read thermometer","Shallow tray for freezer portions"]
+    tools: ["Skillet with lid and tomato base from step 3","Spatula and bowl","Instant-read thermometer","Shallow tray for freezer portions"]
   },
   {
     name: "Fill and tuck",
     time: "5 min",
-    text: "For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out salsa and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter of the beans, {⅓ cup|50 g} garlic butter jasmine rice and {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, use only chilled fillings, wrap individually and freeze promptly.",
+    text: "For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out salsa and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter each of the beans and Mexican rice, then {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, roll only chilled fillings in soft tortillas, wrap individually and freeze promptly without toasting.",
     items: ["tortillas","cheddar"],
     portions: {"cheddar":"Shredded cheddar from step 1"},
-    tools: ["Cooked rice and beans, warm for today or chilled for freezing","Plate and damp paper towel"]
+    tools: ["Mexican rice and beans, warm for today or chilled for freezing","Plate and damp paper towel"]
   },
   {
     name: "Toast seam side down",

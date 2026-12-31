@@ -1750,6 +1750,21 @@
       "path": "recipes/burritos-jasmine.jpg",
       "bytes": 293707,
       "sha256": "4b1dbd5e9c31580973de2368e154bc0c8806cf63ea279cd2544dddc31a1a1fb2"
+    },
+    {
+      "path": "recipes/burritos-mexican-preview.webp",
+      "bytes": 56622,
+      "sha256": "3caf7f0eb08edae6f58232ad347ac608ac96d6c56e46084181c3f5fe3faca8dd"
+    },
+    {
+      "path": "recipes/burritos-mexican-sm.jpg",
+      "bytes": 8030,
+      "sha256": "3ba211615d4ef4a698e1cd380d46c702c5a88c3fd2db31a5bae690d4d9ebcbe0"
+    },
+    {
+      "path": "recipes/burritos-mexican.jpg",
+      "bytes": 307626,
+      "sha256": "26ff06c3f75f3fc2dccb63de3f74822895298b0cb19176f3aa03ee8f89462cd7"
     }
   ]
 }
