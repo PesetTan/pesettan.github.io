@@ -1825,6 +1825,21 @@
       "path": "recipes/italian.jpg",
       "bytes": 236960,
       "sha256": "1edc571b1c31184794828dab7a4c757ae89ecc082a10ee612dd1038e44c1fae5"
+    },
+    {
+      "path": "recipes/skillet-preview.webp",
+      "bytes": 68366,
+      "sha256": "b8e21ec1e23e80084e17d5cc5c5a0169c3f6df748884414f2174240aab3f867a"
+    },
+    {
+      "path": "recipes/skillet-sm.jpg",
+      "bytes": 8639,
+      "sha256": "9d4d75f3b1b784d78d7ebe9256be2deb7c64cff07d16e993121b781dce9f21f7"
+    },
+    {
+      "path": "recipes/skillet.jpg",
+      "bytes": 322971,
+      "sha256": "a140e09d703a11acd141ec19b097d010ecec5e2622b635de4ef37699876ff2a7"
     }
   ]
 }
