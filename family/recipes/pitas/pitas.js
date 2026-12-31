@@ -1,8 +1,8 @@
 'use strict';
 const groups = [
-  ["Chicken and pita pockets", [
+  ["Chicken and tortillas", [
     ["chicken","12 oz","340 g","fully cooked, chilled chicken, skin and bones removed","Use refrigerated roast chicken or leftover shawarma thighs. Weigh the meat after removing any bones."],
-    ["pitas","4","4","soft whole-wheat pocket pitas","Choose 6-inch (15 cm) rounds that open into pockets."],
+    ["tortillas","4 (10-inch)","4 (25 cm)","soft flour tortillas","Choose large, ready-to-eat burrito-size tortillas."],
     ["plainYogurt","1 tbsp","15 g","extra plain Greek yogurt for a toddler, optional"]
   ]],
   ["Lemon and garlic dressing", [
@@ -30,7 +30,7 @@ const steps = [
   {
     name: "Whisk the garlic yogurt",
     time: "3 min",
-    text: "In a large bowl, whisk the Greek yogurt with the lemon juice, finely grated garlic, olive oil, cumin and <strong>{⅛ tsp|0.75 g} fine sea salt</strong>. Chop and stir in the dill. The dressing should cling to a spoon. Keep it thick so it stays inside the pita.",
+    text: "In a large bowl, whisk the Greek yogurt with the lemon juice, finely grated garlic, olive oil, cumin and <strong>{⅛ tsp|0.75 g} fine sea salt</strong>. Chop and stir in the dill. The dressing should cling to a spoon. Keep it thick so it won’t run out of the wrap.",
     items: ["yogurt","lemon","garlic","oil","cumin","salt","dill"],
     portions: {"salt":"{⅛ tsp|0.75 g} fine sea salt to start"},
     tools: ["Large mixing bowl","Fine grater","Whisk or fork"]
@@ -45,16 +45,16 @@ const steps = [
   {
     name: "Coat the chicken",
     time: "2 min",
-    text: "Fold the chicken and carrot into the dressing. If eating now, fold in the dry cucumber. Taste a bite with a piece of pita. If it needs more salt, add up to {⅛ tsp|0.75 g} more to the whole bowl. For a packed lunch, keep the cucumber separate until you eat.",
+    text: "Fold the chicken and carrot into the dressing. If eating now, fold in the dry cucumber. Taste a spoonful. If it needs more salt, add up to {⅛ tsp|0.75 g} more to the whole bowl. For a packed lunch, keep the cucumber separate until you eat.",
     items: ["salt"],
     portions: {"salt":"Up to {⅛ tsp|0.75 g} more fine sea salt, only if needed"},
     tools: ["Mixing bowl with dressing","Shredded chicken, grated carrot and diced cucumber","Large spoon"]
   },
   {
-    name: "Fill at lunchtime",
+    name: "Roll the wraps",
     time: "3 min",
-    text: "Cut the pitas in half and gently open the pockets with your fingers. Divide the filling among the eight halves just before serving. For a toddler, offer the moistened chicken separately with small, thin pieces of soft pita. For later, <strong>pack the filling cold</strong> in a sealed container in an insulated bag with an ice pack above and below it. Wrap the bread separately.",
-    items: ["pitas"],
-    tools: ["Serrated knife","Spoon","For packing, a sealed container, insulated bag and two ice packs"]
+    text: "For a packed lunch, carry the tortillas separately. Keep the chicken mixture and cucumber in separate sealed containers in an insulated bag with ice packs above and below. Stir in the cucumber just before rolling.<br>Lay out four {10-inch|25 cm} flour tortillas. Spoon a quarter of the filling across the lower third of each, leaving {2 inches|5 cm} clear on both sides. Fold the sides in, tuck the bottom edge over the filling and roll snugly away from you. Rest seam-side down and cut in half diagonally.<br>For a toddler, serve the reserved moistened chicken alongside small, flat pieces of soft tortilla. Skip the raw vegetables.",
+    items: ["tortillas"],
+    tools: ["Large spoon","Cutting board and sharp knife","For packing, sealed containers, an insulated bag and two ice packs"]
   }
 ];

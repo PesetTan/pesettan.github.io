@@ -1840,6 +1840,21 @@
       "path": "recipes/skillet.jpg",
       "bytes": 322971,
       "sha256": "a140e09d703a11acd141ec19b097d010ecec5e2622b635de4ef37699876ff2a7"
+    },
+    {
+      "path": "recipes/chicken-wraps-preview.webp",
+      "bytes": 46446,
+      "sha256": "763c1d1c0cbf9b81107f4f75d09c54298a97ac6198a5fb5b834ddefee6276224"
+    },
+    {
+      "path": "recipes/chicken-wraps-sm.jpg",
+      "bytes": 7400,
+      "sha256": "c67ba5549341a11f2c1c73c439750a78d42bfc01e868865bbcc9a3609a7b2d3d"
+    },
+    {
+      "path": "recipes/chicken-wraps.jpg",
+      "bytes": 231298,
+      "sha256": "0f30ffd22598a91e13029cd758639f42203521a843f73718644a934a38535e1d"
     }
   ]
 }
