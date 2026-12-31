@@ -29,6 +29,7 @@ const familyPages = [
   'recipes/pasta/index.html',
   'recipes/miso/index.html',
   'recipes/tamago/index.html',
+  'recipes/italian/index.html',
   'recipes/burritos/index.html',
   'recipes/pitas/index.html',
   'recipes/cheddar/index.html',

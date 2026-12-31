@@ -1810,6 +1810,21 @@
       "path": "recipes/tamago.jpg",
       "bytes": 252147,
       "sha256": "ac209a068155efe30c1ed390a88a5619a04ec2a7c13e33f99b4a8e9971958ef4"
+    },
+    {
+      "path": "recipes/italian-preview.webp",
+      "bytes": 47604,
+      "sha256": "437e838c722470af09f5155ffd38eed517e2382e379c91028f0a4ce7515f3d1a"
+    },
+    {
+      "path": "recipes/italian-sm.jpg",
+      "bytes": 7332,
+      "sha256": "7be5d6cb35d87854059d0eb470452940ff6780538c0168e3f3c35f7c277a36f6"
+    },
+    {
+      "path": "recipes/italian.jpg",
+      "bytes": 236960,
+      "sha256": "1edc571b1c31184794828dab7a4c757ae89ecc082a10ee612dd1038e44c1fae5"
     }
   ]
 }

@@ -503,7 +503,7 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
 
 .all-recipes svg, footer.wrap a > svg[width="14"] { vertical-align: -.15em; }
 
-/* Eight dinners, then four lunches and three bakes. */
+/* Eight dinners, then five lunches and three bakes. */
 @media screen {
   .nav nav.meals .full { display:none; }
   .nav nav.meals .compact { display:inline; }
@@ -524,9 +524,6 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
   .nav nav.meals { order:3; flex-basis:100%; width:100%; max-width:none; }
   .nav .meals a { justify-content:center; }
 }
-@media screen and (min-width:691px) {
-  .nav .meals a:nth-child(9) { grid-column:2 / span 2; }
-}
 @media screen and (max-width:1020px), screen and (min-width:1231px) and (max-width:1340px) {
   .nav nav.meals { gap:.16rem; }
   .nav .meals a { flex-direction:column; border-radius:.75rem; gap:.12rem; font-size:.875rem; padding:.25rem 0; }
@@ -535,12 +532,11 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
   body[data-dish="shawarma"] h1,body:is([data-dish="pasta"],[data-dish="miso"]) h1, body[data-meal="lunch"] h1 { font-size:clamp(2rem,10.5vw,3.7rem); }
 }
 @media screen and (max-width:690px) {
-  .nav nav.meals { grid-template-columns:repeat(12,minmax(0,1fr)); }
-  .nav .meals a:nth-child(n) { grid-column:span 4; flex-direction:row; padding:.2rem 0; gap:.3rem; }
-  .nav .meals a:nth-child(-n+12) { grid-column:span 3; }
+  .nav nav.meals { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .nav .meals a:nth-child(n) { grid-column:span 1; flex-direction:row; padding:.2rem 0; gap:.3rem; }
 }
 @media screen and (max-width:480px) {
-  .nav .meals a:nth-child(-n+12) { flex-direction:column; gap:.12rem; }
+  .nav .meals a:nth-child(n) { flex-direction:column; gap:.12rem; }
 }
 @media screen and (max-width:450px), screen and (min-width:781px) and (max-width:1100px) {
   body:is([data-meal="lunch"],[data-dish="pasta"],[data-dish="miso"]) .jumps { display:grid; grid-template-columns:1fr 1fr; column-gap:1rem; row-gap:.15rem; }
@@ -577,14 +573,14 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
 }
 
 @media screen {
-  body:is([data-dish="miso"],[data-dish="tamago"]) h1 { font-size:clamp(2rem,4.25vw,3.95rem); text-wrap:balance; }
+  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"]) h1 { font-size:clamp(2rem,4.25vw,3.95rem); text-wrap:balance; }
 }
 @media screen and (max-width:780px) {
-  body:is([data-dish="miso"],[data-dish="tamago"]) h1 { font-size:clamp(2rem,9.3vw,3.6rem); }
+  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"]) h1 { font-size:clamp(2rem,9.3vw,3.6rem); }
 }
 @media screen and (min-width:481px) and (max-width:560px) {
-  .nav .meals a:nth-child(-n+12) { flex-direction:column; gap:.12rem; }
+  .nav .meals a:nth-child(n) { flex-direction:column; gap:.12rem; }
 }
 @media screen and (max-width:360px) {
-  .nav .meals a:nth-child(-n+12) { white-space:normal; text-align:center; line-height:1.14; }
+  .nav .meals a:nth-child(n) { white-space:normal; text-align:center; line-height:1.14; }
 }
