@@ -1780,6 +1780,21 @@
       "path": "recipes/pasta.jpg",
       "bytes": 432777,
       "sha256": "9ba8dd0e20b266076951cf0d056a195e4a513cd2c4f98fa2a58902bf60da8926"
+    },
+    {
+      "path": "recipes/miso-preview.webp",
+      "bytes": 73872,
+      "sha256": "cb7b717107174de7667fe5ed618b9b325cf0ffe1fba770db9f58d8a04e97f663"
+    },
+    {
+      "path": "recipes/miso-sm.jpg",
+      "bytes": 8647,
+      "sha256": "e4fe12643e4469264d5e158a8cf67f3cfbf86d1b7741895a27bdf2eb5784a5e1"
+    },
+    {
+      "path": "recipes/miso.jpg",
+      "bytes": 336464,
+      "sha256": "a347f9ddb2351cb6d37be4241fab0fa0f9088d107f5d930df0e2a828b1c4147b"
     }
   ]
 }
