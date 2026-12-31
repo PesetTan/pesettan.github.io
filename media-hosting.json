@@ -1765,6 +1765,21 @@
       "path": "recipes/burritos-mexican.jpg",
       "bytes": 307626,
       "sha256": "26ff06c3f75f3fc2dccb63de3f74822895298b0cb19176f3aa03ee8f89462cd7"
+    },
+    {
+      "path": "recipes/pasta-preview.webp",
+      "bytes": 108374,
+      "sha256": "fda98493c650c50dcb702c08c978c985d22365301fe82f7c480f1c4f94fdbb20"
+    },
+    {
+      "path": "recipes/pasta-sm.jpg",
+      "bytes": 10512,
+      "sha256": "dd31e6b6d905f51b02e3edea8e7948b82107cf5135d98d14f0bdee61e0a022e8"
+    },
+    {
+      "path": "recipes/pasta.jpg",
+      "bytes": 432777,
+      "sha256": "9ba8dd0e20b266076951cf0d056a195e4a513cd2c4f98fa2a58902bf60da8926"
     }
   ]
 }

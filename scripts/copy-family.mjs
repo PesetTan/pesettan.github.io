@@ -26,6 +26,7 @@ const familyPages = [
   'recipes/turkey/index.html',
   'recipes/salmon/index.html',
   'recipes/shawarma/index.html',
+  'recipes/pasta/index.html',
   'recipes/burritos/index.html',
   'recipes/pitas/index.html',
   'recipes/cheddar/index.html',

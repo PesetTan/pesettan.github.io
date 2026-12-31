@@ -75,3 +75,13 @@ footer.wrap a:hover { text-decoration: underline; }
   .shelf-links a { font-size:.875rem; }
 }
 @media print { .shelf-links { display:none; } }
+
+@media screen and (min-width:741px) {
+  .family-dinners .recipe-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
+}
+@media screen and (min-width:1050px) {
+  .family-dinners .recipe-grid { grid-template-columns:repeat(4, minmax(0,1fr)); }
+}
+@media print {
+  .family-dinners .recipe-grid { grid-template-columns:repeat(4, minmax(0,1fr)); }
+}

@@ -11,7 +11,7 @@ recipes = {f'/recipes/{p.parent.name}/' for p in (docs / 'recipes').glob('*/inde
 sources = docs.parent / 'family' / 'recipes'
 assert recipes == {f'/recipes/{p.parent.name}/' for p in sources.glob('*/index.html')}
 lunches = {'/recipes/burritos/', '/recipes/pitas/', '/recipes/cheddar/'}
-assert {'/recipes/tenderloin/', '/recipes/shawarma/'} | lunches <= recipes
+assert {'/recipes/tenderloin/', '/recipes/shawarma/', '/recipes/pasta/'} | lunches <= recipes
 routes = (destinations - projects - {'/alyna/birthday-2027/'}) | recipes | {'/'}
 
 
