@@ -1,13 +1,13 @@
 'use strict';
 const groups = [
   ["Mexican red rice", [
-    ["jasmine","1⅓ cups","200 g","cooked white jasmine rice","Measure before seasoning. For the dry rice option, see Kitchen notes before starting."],
+    ["jasmine","1⅓ cups","200 g","cooked white jasmine rice","Measure before seasoning. For rice from scratch, use ½ cup (95 g) dry jasmine rice instead."],
     ["riceOil","2 tsp","10 ml","olive oil for the rice"],
     ["riceOnion","2 tbsp","20 g","finely minced white onion"],
     ["riceGarlic","1 small clove","1 small clove","garlic, finely grated for the rice"],
     ["ricePaste","1 tbsp","16 g","no-salt-added tomato paste"],
     ["riceCumin","¼ tsp","1.25 ml","ground cumin for the rice"],
-    ["riceBroth","2 tbsp","30 ml","unsalted vegetable broth","For the quick method with cooked rice."],
+    ["riceBroth","2 tbsp","30 ml","unsalted vegetable broth","For dry rice, use ¾ cup (180 ml) total or follow the package ratio."],
     ["riceSalt","⅛ tsp","0.75 g","fine sea salt for the rice","Skip if the rice or broth is salted."]
   ]],
   ["Spiced pinto beans", [
@@ -27,11 +27,11 @@ const groups = [
 ];
 const steps = [
   {
-    name: "Prep the filling",
-    time: "4 min",
-    text: "Rinse and drain the beans, mince the onion, grate the two garlic cloves separately and shred the cheddar. <strong>For the quick version,</strong> measure {1⅓ cups|200 g} cooked jasmine rice. Use fresh hot rice or rice chilled within 1 hour and refrigerated for less than 24 hours. Use only freshly cooked rice for freezer batches. <strong>Starting with dry rice?</strong> Make the rice as directed in Kitchen notes, cooking the beans in step 2 while it simmers. Then go straight to step 5.",
+    name: "Prep and choose your rice method",
+    time: "4 min prep",
+    text: "Rinse and drain the beans, mince the onion, grate the two garlic cloves separately and shred the cheddar.<br><strong>Quick · 25 min total</strong><br>Measure {1⅓ cups|200 g} cooked jasmine rice. Use fresh hot rice or rice chilled within 1 hour and refrigerated for less than 24 hours. Use only freshly cooked rice for freezer batches.<br><strong>From scratch · 45–50 min total</strong><br>In a small saucepan, toast {½ cup|95 g} dry jasmine rice in {2 tsp|10 ml} olive oil over medium heat for 4–5 minutes, stirring until lightly golden. Add the onion and cook for 2 minutes. Stir in the smaller garlic clove, {1 tbsp|16 g} tomato paste and {¼ tsp|1.25 ml} cumin for 30 seconds.<br>Add {¾ cup|180 ml} broth total or follow the rice package ratio. Add {⅛ tsp|0.75 g} salt if the broth is unsalted. Bring to a boil, cover and simmer on low for 15–18 minutes until absorbed. Rest covered off heat for 10 minutes, then fluff. For freezing, spread in a shallow layer and chill within 1 hour.<br><strong>Make the beans in step 2 while the rice simmers, then skip to step 5.</strong>",
     items: ["jasmine","beans","riceOnion","riceGarlic","garlic","cheddar"],
-    tools: ["Fine sieve","Knife and board","Grater","Measuring cup or scale"]
+    tools: ["Fine sieve","Knife and board","Grater","Measuring cup or scale","Small saucepan with a tight lid for dry rice"]
   },
   {
     name: "Mash the spiced beans",
@@ -52,7 +52,7 @@ const steps = [
   {
     name: "Finish the Mexican rice",
     time: "4 min",
-    text: "Stir {2 tbsp|30 ml} broth and {⅛ tsp|0.75 g} salt into the tomato base. Skip the salt if the broth or rice is salted. Fold in the jasmine rice, breaking up clumps gently. Cover over medium-low heat until hot, about 2–3 minutes. If starting with chilled rice, stir and check for <strong>{165°F|74°C} throughout</strong>. Give it longer if needed. Uncover and stir until the grains are evenly red and no liquid pools in the pan. Transfer to a bowl and wipe the skillet clean. For freezing, spread freshly made rice in a shallow layer and chill within 1 hour of cooking.",
+    text: "If you made the rice from scratch, go to step 5. Stir {2 tbsp|30 ml} broth and {⅛ tsp|0.75 g} salt into the tomato base. Skip the salt if the broth or rice is salted. Fold in the jasmine rice, breaking up clumps gently. Cover over medium-low heat until hot, about 2–3 minutes. If starting with chilled rice, stir and check for <strong>{165°F|74°C} throughout</strong>. Give it longer if needed. Uncover and stir until the grains are evenly red and no liquid pools in the pan. Transfer to a bowl and wipe the skillet clean. For freezing, spread freshly made rice in a shallow layer and chill within 1 hour of cooking.",
     items: ["riceBroth","riceSalt","jasmine"],
     portions: {"jasmine":"Cooked jasmine rice from step 1"},
     tools: ["Skillet with lid and tomato base from step 3","Spatula and bowl","Instant-read thermometer","Shallow tray for freezer portions"]
@@ -60,7 +60,7 @@ const steps = [
   {
     name: "Fill and tuck",
     time: "5 min",
-    text: "For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out salsa and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter each of the beans and Mexican rice, then {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, roll only chilled fillings in soft tortillas, wrap individually and freeze promptly without toasting.",
+    text: "If you started with dry rice, measure about {1⅓ cups|200 g} finished Mexican rice for four burritos. For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out salsa and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter each of the beans and Mexican rice, then {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, roll only chilled fillings in soft tortillas, wrap individually and freeze promptly without toasting.",
     items: ["tortillas","cheddar"],
     portions: {"cheddar":"Shredded cheddar from step 1"},
     tools: ["Mexican rice and beans, warm for today or chilled for freezing","Plate and damp paper towel"]
