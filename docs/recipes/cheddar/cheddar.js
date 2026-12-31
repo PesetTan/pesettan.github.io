@@ -11,7 +11,7 @@ const groups = [
   ["Broccoli and cheddar", [
     ["broccoli","2½ cups","225 g","fresh broccoli florets","Measure after cutting away tough stalks."],
     ["milk","½ cup","120 ml","whole milk"],
-    ["mustard","½ tsp","2.5 ml","dry mustard powder","Optional, for a little tang."],
+    ["mustard","1 tsp","5 ml","smooth Dijon mustard"],
     ["cheddar","1¼ cups","140 g","freshly grated sharp yellow cheddar","Use a 5 oz block. Grate while the orzo simmers."],
     ["pepper","","","freshly ground black pepper for adult bowls, optional"]
   ]]
@@ -34,7 +34,7 @@ const steps = [
   {
     name: "Cook the broccoli until tender",
     time: "4–5 min",
-    text: "Stir in the broccoli and simmer for 3 minutes, stirring often. Whisk the optional mustard into {½ cup|120 ml} whole milk. Stir it into the orzo and simmer gently for 1–2 minutes. The broccoli should crush with a fork and the pasta should be tender with a little sauce between the grains. If the orzo is still firm and the pan looks dry, stir in {2 tbsp|30 ml} hot water and check again in 1 minute.",
+    text: "Stir in the broccoli and simmer for 3 minutes, stirring often. Whisk {1 tsp|5 ml} smooth Dijon mustard into {½ cup|120 ml} whole milk until smooth. Stir the mixture into the orzo and simmer gently for 1–2 minutes. The broccoli should crush with a fork and the pasta should be tender with a little sauce between the grains. If the orzo is still firm and the pan looks dry, stir in {2 tbsp|30 ml} hot water and check again in 1 minute.",
     items: ["milk","mustard"],
     tools: ["Small whisk or fork","Prepared broccoli from step 2"]
   },
