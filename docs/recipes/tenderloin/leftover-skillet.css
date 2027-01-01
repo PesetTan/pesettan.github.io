@@ -1,0 +1,70 @@
+.skillet-link { display:inline-flex; align-items:center; gap:.55rem; margin-top:1.15rem; color:var(--forest); font-weight:650; text-underline-offset:.25em; }
+#leftover-skillet { border-top:1px solid var(--line); padding:clamp(2rem,4vw,3.5rem) 0; }
+.hash-intro,.hash-body { display:grid; grid-template-columns:36% 59%; align-items:start; justify-content:space-between; }
+.hash-intro { align-items:center; margin-bottom:2rem; }
+.hash-intro img { width:100%; height:auto; border-radius:1.05rem; }
+.hash-intro .eyebrow { margin-bottom:.65rem; font-size:.875rem; letter-spacing:.12em; }
+.hash-intro h2 { font-size:clamp(2.1rem,3.6vw,3.3rem); line-height:1.04; text-wrap:balance; }
+.hash-intro h2 em { color:var(--leaf); font-weight:400; }
+.hash-intro p { max-width:51ch; margin:.9rem 0 1.15rem; color:#474c43; font-size:1.0625rem; }
+.hash-controls { display:flex; align-items:center; flex-wrap:wrap; gap:.75rem; }
+.hash-controls button { min-height:46px; padding:.76rem 1.1rem; }
+.hash-body h3 { margin:0; font:400 1.88rem/1.14 var(--title); letter-spacing:-.025em; color:var(--forest); }
+.hash-side { padding:clamp(1.3rem,2.2vw,2rem); background:var(--soft); border-radius:1.05rem; }
+.hash-side .section-head { flex-wrap:wrap; }
+.hash-side .list-stats { margin:.75rem 0; }
+.hash-list,.hash-method { list-style:none; padding:0; }
+.hash-list label { display:flex; align-items:flex-start; gap:.8rem; padding:.55rem 0; cursor:pointer; }
+.hash-list input { margin:.18rem 0 0; flex:none; width:1.14rem; height:1.14rem; accent-color:var(--forest); }
+.hash-method > li { padding:1.25rem 0; display:grid; grid-template-columns:auto 1fr; gap:1rem; border-bottom:1px solid var(--line); }
+.hash-method > li:last-child { border-bottom:0; padding-bottom:0; }
+.hash-method h4 { font-size:1.2rem; letter-spacing:-.025em; line-height:1.3; margin:0; }
+.hash-method p,.hash-side p { margin-top:.45rem; color:#474c43; line-height:1.6; }
+.hash-side p { border-top:1px solid var(--darkline); padding-top:1rem; margin-top:1rem; }
+.hash-sources { margin-top:2rem; border-top:1px solid var(--line); color:var(--muted); font-size:.95rem; }
+.hash-sources summary { padding:.9rem 0; color:var(--forest); font-weight:620; cursor:pointer; }
+.hash-sources ol { margin:1rem 0; padding-left:1.4rem; }
+.hash-sources li { margin-bottom:.45rem; }
+.hash-sources p+p { margin-top:.65rem; }
+#hash-step-title { margin:1rem 0; font-size:clamp(1.9rem,4vw,2.5rem); }
+.hash-direction { font-size:1.16rem; line-height:1.55; }
+.hash-close { width:2.5rem; height:2.5rem; border-radius:50%; background:var(--soft); }
+@media screen and (max-width:850px) {
+  .hash-intro,.hash-body { grid-template-columns:1fr; gap:1.5rem; }
+  .hash-intro img { max-height:21rem; object-fit:cover; }
+  .hash-intro p { max-width:none; }
+  .hash-controls { gap:.5rem; }
+  .hash-controls button { font-size:.94rem; padding:.7rem .9rem; }
+  .hash-method .step-heading { flex-wrap:wrap; gap:.25rem .8rem; }
+}
+@media screen and (max-width:480px) {
+  .hash-method > li { gap:.75rem; }
+  .hash-method .step-heading { display:block; }
+  .hash-method .time { margin-top:.35rem; }
+  .hash-controls button { flex:1 0 auto; }
+  .hash-intro .eyebrow { font-size:.8rem; }
+}
+@media print {
+  .skillet-link,body:not(.printing-skillet) #leftover-skillet,
+  body.printing-skillet main > :not(#leftover-skillet),
+  #leftover-skillet :is(.hash-sources,.hash-controls,.units,.list-stats,.eyebrow,img,dialog) { display:none!important; }
+  #leftover-skillet { border:0; padding:0; }
+  .hash-intro { display:block; margin-bottom:14pt; }
+  .hash-intro h2 { font-size:24pt; }
+  .hash-intro p { margin:6pt 0; max-width:none; font-size:10pt; }
+  .hash-intro::after { content:"Serves 2 · 15–20 min"; font-weight:650; }
+  .hash-body { grid-template-columns:32% 64%; }
+  .hash-body h3 { font-size:16pt; }
+  .hash-side { padding:0; }
+  .hash-list label { gap:5pt; padding:5pt 0; }
+  .hash-list .item { color:black; text-decoration:none; }
+  .hash-list input { appearance:none; width:10pt; height:10pt; border:1px solid #777; }
+  .hash-method > li { padding:7pt 0; gap:6pt; break-inside:avoid; }
+  .hash-method h4 { font-size:12pt; }
+  .hash-method .step-heading { display:flex; min-height:0; }
+  .hash-method p,.hash-side p { line-height:1.38; color:black; }
+}
+.hash-segments { display:flex; gap:5px; margin:0 2rem; }
+.hash-segments span { flex:1; height:4px; border-radius:6px; background:#dedfd7; }
+.hash-segments .filled { background:var(--leaf); }
+.hash-content { overflow:auto; overscroll-behavior:contain; padding:clamp(1.25rem,4vw,2rem); }

@@ -1900,6 +1900,11 @@
       "path": "recipes/turkey-mash.jpg",
       "bytes": 310782,
       "sha256": "3ef910ceea0d0fd4f3f8d52875492946062a36a92f12b0df83c8a37df79ab72f"
+    },
+    {
+      "path": "recipes/leftover-skillet.webp",
+      "bytes": 205246,
+      "sha256": "2e0e949731864ab8e78f914fcb27fca9d96fcbb87b61e8c148079950f3df179a"
     }
   ]
 }
