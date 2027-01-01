@@ -1870,6 +1870,21 @@
       "path": "recipes/skillet-spiced.jpg",
       "bytes": 331484,
       "sha256": "5b42076b9d24f009bbc599b80c92a67d60350a2c6170c91e5d85575582c980b6"
+    },
+    {
+      "path": "recipes/turkey-mash-preview.webp",
+      "bytes": 74452,
+      "sha256": "473f1df8947a7ec5a81c8f884911d62aaac1401a1018b399ba126cb39871b023"
+    },
+    {
+      "path": "recipes/turkey-mash-sm.jpg",
+      "bytes": 8733,
+      "sha256": "4a27c9fc6e8626b734d68460d7e3820febaf40e5bbb06db7c08cb8cfc90625c2"
+    },
+    {
+      "path": "recipes/turkey-mash.jpg",
+      "bytes": 310782,
+      "sha256": "3ef910ceea0d0fd4f3f8d52875492946062a36a92f12b0df83c8a37df79ab72f"
     }
   ]
 }
