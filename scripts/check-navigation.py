@@ -10,7 +10,7 @@ destinations = {'/recipes/', '/alyna/', '/daisy/', '/alyna/birthday-2027/',
 recipes = {f'/recipes/{p.parent.name}/' for p in (docs / 'recipes').glob('*/index.html')}
 sources = docs.parent / 'family' / 'recipes'
 assert recipes == {f'/recipes/{p.parent.name}/' for p in sources.glob('*/index.html')}
-daytime = {'/recipes/skillet/', '/recipes/italian/', '/recipes/tamago/', '/recipes/burritos/', '/recipes/pitas/', '/recipes/cheddar/'}
+daytime = {'/recipes/pancakes/', '/recipes/skillet/', '/recipes/italian/', '/recipes/tamago/', '/recipes/burritos/', '/recipes/pitas/', '/recipes/cheddar/'}
 assert {'/recipes/tenderloin/', '/recipes/shawarma/', '/recipes/pasta/', '/recipes/miso/'} | daytime <= recipes
 routes = (destinations - projects - {'/alyna/birthday-2027/'}) | recipes | {'/'}
 

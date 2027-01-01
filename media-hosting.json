@@ -1767,6 +1767,21 @@
       "sha256": "26ff06c3f75f3fc2dccb63de3f74822895298b0cb19176f3aa03ee8f89462cd7"
     },
     {
+      "path": "recipes/pancakes-preview.webp",
+      "bytes": 59792,
+      "sha256": "704cdbe11704ae0c39d4ffdd2ceb599841bf4ff54652d14b38ae6891644ef6a4"
+    },
+    {
+      "path": "recipes/pancakes-sm.jpg",
+      "bytes": 8543,
+      "sha256": "750c297aba72b06aac2d2b0e00156c19afd5f5b87a40420616b215759ca79bae"
+    },
+    {
+      "path": "recipes/pancakes.jpg",
+      "bytes": 326133,
+      "sha256": "7015cfe9cda202eb15a7606620479af925092aea580b6933d57e7b01d3cc2e14"
+    },
+    {
       "path": "recipes/pasta-preview.webp",
       "bytes": 108374,
       "sha256": "fda98493c650c50dcb702c08c978c985d22365301fe82f7c480f1c4f94fdbb20"

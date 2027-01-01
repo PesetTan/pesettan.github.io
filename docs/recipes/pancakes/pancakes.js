@@ -1,0 +1,64 @@
+'use strict';
+
+const groups = [
+  ['Buttermilk batter', [
+    ['flour', '2 cups', '240 g', 'all-purpose flour', 'Spoon into the cup and level the top.'],
+    ['powder', '1½ tsp', '6 g', 'baking powder'],
+    ['soda', '¾ tsp', '3.5 g', 'baking soda'],
+    ['salt', '¼ tsp', '1.5 g', 'fine salt'],
+    ['buttermilk', '2 cups', '480 ml', 'plain cultured buttermilk', 'Shake well before measuring.'],
+    ['eggs', '2 large', '2 large', 'eggs'],
+    ['vanilla', '1 tsp', '5 ml', 'vanilla extract'],
+    ['melted', '3 tbsp', '42 g', 'unsalted butter', 'For melting into the batter.'],
+    ['oil', '1 tsp', '5 ml', 'neutral oil', 'For the skillet, as needed.']
+  ]],
+  ['Cinnamon butter', [
+    ['soft', '4 tbsp', '57 g', 'unsalted butter', 'Soft enough to mash with a fork.'],
+    ['cinnamon', '½ tsp', '1.3 g', 'ground cinnamon'],
+    ['sugar', '1 tbsp', '13 g', 'packed light brown sugar', 'Optional, for the adult portion only.']
+  ]],
+  ['Optional fruit', [
+    ['banana', '1 medium', '1 medium', 'ripe banana', 'Choose one with a few brown spots.']
+  ]]
+];
+
+const steps = [
+  {
+    name: 'Measure and melt', time: '3 min',
+    text: 'Melt {3 tbsp|42 g} of butter in short microwave bursts. Let it cool until just warm. Keep the softened butter for the topping separate. In a large bowl, whisk together the flour, baking powder, baking soda and salt, breaking up any clumps of soda.',
+    items: ['melted', 'flour', 'powder', 'soda', 'salt'],
+    tools: ['Microwave-safe cup', 'Large bowl', 'Whisk']
+  },
+  {
+    name: 'Fold the batter gently', time: '2 min',
+    text: 'Whisk the buttermilk, eggs and vanilla in a second bowl. Whisk in the melted butter. Pour into the flour mixture. Fold from the bottom just until the last dry streak disappears. Leave small lumps alone. Never taste raw batter. Wash your hands and any utensils that touched it.',
+    items: ['buttermilk', 'eggs', 'vanilla'],
+    tools: ['Medium bowl', 'Whisk', 'Flexible spatula']
+  },
+  {
+    name: 'Rest the batter and make the cinnamon butter', time: '10 min',
+    text: 'Leave the batter undisturbed for 10 minutes. Meanwhile, beat the softened butter and cinnamon with a fork until fluffy. Set aside {1 tsp|5 g} for the toddler before beating the optional brown sugar into the rest. During the last 3 minutes, warm a lightly oiled {12-inch|30 cm} nonstick skillet over medium-low heat.',
+    items: ['soft', 'cinnamon', 'sugar', 'oil'],
+    tools: ['Small bowl', 'Fork', '{12-inch|30 cm} nonstick skillet', 'Pastry brush']
+  },
+  {
+    name: 'Watch for bubbles', time: '2–3 min per batch',
+    text: 'The batter should fall in thick ribbons. If it barely drops from the spoon, gently fold in {1 tbsp|15 ml} of water. Scoop {¼ cup|60 ml} per pancake, leaving space for three {4-inch|10 cm} rounds. Cook until the edges look matte, bubbles pop and leave little holes, and the bottoms are golden.',
+    items: [], tools: ['{¼-cup measure|60 ml scoop}', 'Thin turner']
+  },
+  {
+    name: 'Flip once and check the middle', time: '1–2 min per batch',
+    text: 'Turn each pancake gently and let it puff without pressing. Cook until golden underneath. Split the thickest one at the center. The crumb should be springy and fully set. If you see wet batter, lower the heat and cook a little longer. Transfer to a clean plate. Repeat steps 4 and 5 for the remaining batter, about 4–5 batches in all.',
+    items: [], tools: ['Thin turner', 'Clean plate', 'Table knife']
+  },
+  {
+    name: 'Spread the butter while warm', time: '2 min',
+    text: 'Spread a little reserved unsweetened cinnamon butter on a soft pancake for the toddler. Cut into small, easy-to-chew pieces and let cool. If using banana, mash some for the toddler and slice the rest for the table. Serve seated upright with close supervision. Spoon the remaining cinnamon butter over warm stacks and add banana if you like.',
+    items: ['banana'], tools: ['Fork', 'Table knife', 'Serving plates']
+  },
+  {
+    name: 'Save any extras', time: 'After breakfast',
+    text: 'Refrigerate plain pancakes and butter separately in shallow, covered containers within 2 hours, or 1 hour above {90°F|32°C}. Keep at {40°F|4°C} or colder and use within 3–4 days. Reheat pancakes until the center reaches {165°F|74°C}. Let the toddler portion cool again before serving.',
+    items: [], tools: ['Shallow containers', 'Food thermometer']
+  }
+];

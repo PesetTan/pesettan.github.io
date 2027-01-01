@@ -503,7 +503,7 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
 
 .all-recipes svg, footer.wrap a > svg[width="14"] { vertical-align: -.15em; }
 
-/* Eight dinners, then breakfast, five lunches and three bakes. */
+/* Eight dinners, two breakfasts, five lunches and three bakes. */
 @media screen {
   .nav nav.meals .full { display:none; }
   .nav nav.meals .compact { display:inline; }
@@ -524,10 +524,10 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
   .nav nav.meals { order:3; flex-basis:100%; width:100%; max-width:none; }
   .nav .meals a { justify-content:center; }
 }
-@media screen and (min-width:691px) {
-  .nav .meals a:first-child { grid-column:2 / span 2; }
+@media screen and (min-width:691px) and (max-width:800px) {
+  .nav nav.meals { grid-template-columns:repeat(12,minmax(0,1fr)); }
 }
-@media screen and (max-width:1150px), screen and (min-width:1231px) and (max-width:1420px) {
+@media screen and (min-width:691px) {
   .nav nav.meals { gap:.16rem; }
   .nav .meals a { flex-direction:column; border-radius:.75rem; gap:.12rem; font-size:.875rem; padding:.25rem 0; }
 }
@@ -537,7 +537,7 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
 @media screen and (max-width:690px) {
   .nav nav.meals { grid-template-columns:repeat(12,minmax(0,1fr)); }
   .nav .meals a:nth-child(n) { grid-column:span 4; flex-direction:row; padding:.2rem 0; gap:.3rem; }
-  .nav .meals a:nth-child(-n+8) { grid-column:span 3; }
+  .nav .meals a:nth-child(-n+12) { grid-column:span 3; }
 }
 @media screen and (max-width:480px) {
   .nav .meals a:nth-child(n) { flex-direction:column; gap:.12rem; }
@@ -577,10 +577,10 @@ body[data-dish="chicken"] h1 {font-size:clamp(2.8rem,4.9vw,4.35rem)}
 }
 
 @media screen {
-  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"],[data-dish="skillet"]) h1 { font-size:clamp(2rem,4.25vw,3.95rem); text-wrap:balance; }
+  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"],[data-dish="skillet"],[data-dish="pancakes"]) h1 { font-size:clamp(2rem,4.25vw,3.95rem); text-wrap:balance; }
 }
 @media screen and (max-width:780px) {
-  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"],[data-dish="skillet"]) h1 { font-size:clamp(2rem,9.3vw,3.6rem); }
+  body:is([data-dish="miso"],[data-dish="tamago"],[data-dish="italian"],[data-dish="skillet"],[data-dish="pancakes"]) h1 { font-size:clamp(2rem,9.3vw,3.6rem); }
 }
 @media screen and (min-width:481px) and (max-width:560px) {
   .nav .meals a:nth-child(n) { flex-direction:column; gap:.12rem; }

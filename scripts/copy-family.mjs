@@ -30,6 +30,7 @@ const familyPages = [
   'recipes/miso/index.html',
   'recipes/tamago/index.html',
   'recipes/italian/index.html',
+  'recipes/pancakes/index.html',
   'recipes/skillet/index.html',
   'recipes/burritos/index.html',
   'recipes/pitas/index.html',
