@@ -19,10 +19,15 @@ const groups = [
     ["beanSalt","¼ tsp","1.5 g","fine sea salt for the beans","Omit if the beans are already salted."],
     ["water","3 tbsp","45 ml","water for the beans"]
   ]],
-  ["Roll and serve", [
+  ["To roll", [
     ["tortillas","4","4","large soft flour tortillas","Choose 10-inch (25 cm) tortillas so the ends tuck in."],
-    ["cheddar","1 cup","113 g","freshly shredded sharp cheddar"],
-    ["salsa","½ cup","120 ml","mild red salsa, for dipping"]
+    ["cheddar","1 cup","113 g","freshly shredded sharp cheddar"]
+  ]],
+  ["Smoky salsa crema · 4 servings", [
+    ["sourCream","½ cup","120 g","sour cream"],
+    ["salsa","2 tbsp","30 ml","mild red salsa","Spoon off excess liquid if the salsa is watery."],
+    ["lime","1 tsp","5 ml","fresh lime juice"],
+    ["smokedPaprika","¼ tsp","1.25 ml","mild smoked paprika"]
   ]]
 ];
 const steps = [
@@ -60,16 +65,16 @@ const steps = [
   {
     name: "Fill and tuck",
     time: "5 min",
-    text: "If you started with dry rice, measure about {1⅓ cups|200 g} finished Mexican rice for four burritos. For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out salsa and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter each of the beans and Mexican rice, then {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, roll only chilled fillings in soft tortillas, wrap individually and freeze promptly without toasting.",
+    text: "If you started with dry rice, measure about {1⅓ cups|200 g} finished Mexican rice for four burritos. For a toddler, set aside warm rice and beans. Mash every bean smooth, soften with a splash of water and mix in a little finely shredded cheddar. Leave out the crema and crisp tortilla. For lunch now, warm the tortillas under a damp paper towel in the microwave for 20–30 seconds. On the lower third of each, layer a quarter each of the beans and Mexican rice, then {¼ cup|28 g} cheddar. Fold in both sides, tuck the bottom over the filling and roll snugly. For the freezer, roll only chilled fillings in soft tortillas, wrap individually and freeze promptly without toasting. Keep the sauce out of the freezer and mix it on serving day.",
     items: ["tortillas","cheddar"],
     portions: {"cheddar":"Shredded cheddar from step 1"},
     tools: ["Mexican rice and beans, warm for today or chilled for freezing","Plate and damp paper towel"]
   },
   {
-    name: "Toast seam side down",
+    name: "Toast and stir up the crema",
     time: "4 min",
-    text: "Set the dry skillet over medium heat. Lay today’s burritos seam side down in one layer. Toast for 1–2 minutes per side until golden and the cheddar softens. Work in batches if crowded. Halve diagonally and serve with salsa on the side. Let the toddler portion cool before serving. <strong>Reheat rice only once.</strong> Eat the hot burritos now. Thaw frozen ones in the fridge, unwrap and reheat to {165°F|74°C} throughout before serving.",
-    items: ["salsa"],
-    tools: ["Rolled burritos for today","Dry skillet, spatula and knife"]
+    text: "Set the dry skillet over medium heat. Lay today’s burritos seam side down in one layer. Toast for 1–2 minutes per side until golden and the cheddar softens. Work in batches if crowded. <br>While the burritos toast, stir {½ cup|120 g} sour cream, {2 tbsp|30 ml} mild red salsa, {1 tsp|5 ml} lime juice and {¼ tsp|1.25 ml} smoked paprika together in a small bowl. The crema should cling to a spoon. If it’s too thick, stir in a few drops of water.<br>Slice the burritos diagonally and serve about {2½ tbsp|38 ml} of cool crema alongside each for dipping. Let the toddler portion cool before serving. <strong>Reheat rice only once.</strong> Eat the hot burritos now. Thaw frozen ones in the fridge, unwrap and reheat to {165°F|74°C} throughout before serving.",
+    items: ["sourCream","salsa","lime","smokedPaprika"],
+    tools: ["Rolled burritos for today","Dry skillet, spatula and knife","Small bowl and spoon"]
   }
 ];
