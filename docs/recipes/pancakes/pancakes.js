@@ -9,11 +9,11 @@ const groups = [
     ['buttermilk', '1 cup', '240 ml', 'plain cultured buttermilk', 'Shake well before measuring.'],
     ['eggs', '1 large', '1 large', 'egg'],
     ['vanilla', '½ tsp', '2.5 ml', 'vanilla extract'],
-    ['melted', '1½ tbsp', '21 g', 'unsalted butter', 'For melting into the batter.'],
+    ['melted', '1½ tbsp', '21 g', 'unsalted butter for the batter', 'Melt in step 1 and whisk into the wet ingredients in step 2.'],
     ['oil', '½ tsp', '2.5 ml', 'neutral oil', 'For the skillet, as needed.']
   ]],
   ['Cinnamon butter', [
-    ['soft', '2 tbsp', '28.5 g', 'unsalted butter', 'Soft enough to mash with a fork.'],
+    ['soft', '2 tbsp', '28.5 g', 'unsalted butter for the topping', 'Soften at room temperature. Keep separate from the batter.'],
     ['cinnamon', '¼ tsp', '0.65 g', 'ground cinnamon'],
     ['sugar', '1½ tsp', '6.5 g', 'packed light brown sugar', 'Optional, for the adult portion only.']
   ]],
@@ -24,20 +24,21 @@ const groups = [
 
 const steps = [
   {
-    name: 'Measure and melt', time: '3 min',
-    text: 'Melt {1½ tbsp|21 g} of butter in short microwave bursts. Let it cool until just warm. Keep the softened butter for the topping separate. In a large bowl, whisk together the flour, baking powder, baking soda and salt, breaking up any clumps of soda.',
+    name: 'Melt the butter for the batter', time: '3 min',
+    text: 'Melt {1½ tbsp|21 g} of unsalted butter in short microwave bursts. Let it cool until just warm. Leave the separate {2 tbsp|28.5 g} for the cinnamon topping unmelted. In a large bowl, whisk together the flour, baking powder, baking soda and salt, breaking up any clumps of soda.',
     items: ['melted', 'flour', 'powder', 'soda', 'salt'],
     tools: ['Microwave-safe cup', 'Large bowl', 'Whisk']
   },
   {
-    name: 'Fold the batter gently', time: '2 min',
-    text: 'Whisk the buttermilk, egg and vanilla in a second bowl. Whisk in the melted butter. Pour into the flour mixture. Fold from the bottom just until the last dry streak disappears. Leave small lumps alone. Never taste raw batter. Wash your hands and any utensils that touched it.',
-    items: ['buttermilk', 'eggs', 'vanilla'],
+    name: 'Whisk in the melted butter, then fold', time: '2 min',
+    text: 'Whisk the buttermilk, egg and vanilla in a second bowl. Slowly whisk in all {1½ tbsp|21 g} of melted butter from step 1. Pour this mixture into the dry ingredients. Fold from the bottom just until the last dry streak disappears. Leave small lumps alone. Never taste raw batter. Wash your hands and any utensils that touched it.',
+    items: ['buttermilk', 'eggs', 'vanilla', 'melted'],
+    portions: {melted: '<b>{1½ tbsp|21 g}</b> melted butter from step 1'},
     tools: ['Medium bowl', 'Whisk', 'Flexible spatula']
   },
   {
     name: 'Rest the batter and make the cinnamon butter', time: '10 min',
-    text: 'Leave the batter undisturbed for 10 minutes. Meanwhile, beat the softened butter and cinnamon with a fork until fluffy. Set aside {½ tsp|2.5 g} for the toddler before beating the optional brown sugar into the rest. During the last 3 minutes, warm a lightly oiled {12-inch|30 cm} nonstick skillet over medium-low heat.',
+    text: 'Leave the batter undisturbed for 10 minutes. In a small bowl, beat the separate {2 tbsp|28.5 g} of softened butter with the cinnamon until fluffy. Use this butter only as a topping. Set aside {½ tsp|2.5 g} for the toddler before beating the optional brown sugar into the rest. During the last 3 minutes, warm a lightly oiled {12-inch|30 cm} nonstick skillet over medium-low heat.',
     items: ['soft', 'cinnamon', 'sugar', 'oil'],
     tools: ['Small bowl', 'Fork', '{12-inch|30 cm} nonstick skillet', 'Pastry brush']
   },
